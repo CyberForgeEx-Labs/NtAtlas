@@ -1,0 +1,150 @@
+NtUserCreateWindowEx              // Extended window creation
+NtUserDestroyWindow               // Destroy window
+NtUserShowWindow                  // Show window
+NtUserSetWindowPos                // Set window position
+NtUserGetWindowRect               // Get window rectangle
+NtUserGetClientRect               // Get client rectangle
+NtUserAdjustWindowRectEx          // Adjust window rectangle
+NtUserSetWindowLong               // Set window long value
+NtUserGetWindowLong               // Get window long value
+NtUserSetWindowLongPtr            // Set window long pointer
+NtUserGetWindowLongPtr            // Get window long pointer
+NtUserSetClassLong                // Set class long value
+NtUserGetClassLong                // Get class long value
+NtUserSetClassLongPtr             // Set class long pointer
+NtUserGetClassLongPtr             // Get class long pointer
+NtUserSetWindowText               // Set window text
+NtUserGetWindowText               // Get window text
+NtUserGetWindowTextLength         // Get window text length
+NtUserSetWindowWord               // Set window word
+NtUserGetWindowWord               // Get window word
+NtUserSetClassWord                // Set class word
+NtUserGetClassWord                // Get class word
+NtUserSetWindowRgn                // Set window region
+NtUserGetWindowRgn                // Get window region
+NtUserSetWindowRgnEx              // Extended set window region
+NtUserGetWindowRgnEx              // Extended get window region
+NtUserSetWindowPlacement          // Set window placement
+NtUserGetWindowPlacement          // Get window placement
+NtUserSetWindowPlacementEx        // Extended set window placement
+NtUserGetWindowPlacementEx        // Extended get window placement
+NtUserSetWindowDisplayAffinity    // Set window display affinity
+NtUserGetWindowDisplayAffinity    // Get window display affinity
+NtUserSetWindowDisplayAffinityEx  // Extended set window display affinity
+NtUserGetWindowDisplayAffinityEx  // Extended get window display affinity
+NtUserSetWindowCompositionAttribute // Set window composition attribute
+NtUserGetWindowCompositionAttribute // Get window composition attribute
+NtUserSetWindowCompositionAttributeEx // Extended set window composition
+NtUserGetWindowCompositionAttributeEx // Extended get window composition
+NtUserSetWindowAttribute          // Set window attribute
+NtUserGetWindowAttribute          // Get window attribute
+NtUserSetWindowAttributeEx        // Extended set window attribute
+NtUserGetWindowAttributeEx        // Extended get window attribute
+NtUserSetWindowStyle              // Set window style
+NtUserGetWindowStyle              // Get window style
+NtUserSetWindowStyleEx            // Extended set window style
+NtUserGetWindowStyleEx            // Extended get window style
+NtUserSetWindowExStyle            // Set window extended style
+NtUserGetWindowExStyle            // Get window extended style
+NtUserSetWindowExStyleEx          // Extended set window extended style
+NtUserGetWindowExStyleEx          // Extended get window extended style
+NtUserSetWindowOwner              // Set window owner
+NtUserGetWindowOwner              // Get window owner
+NtUserSetWindowOwnerEx            // Extended set window owner
+NtUserGetWindowOwnerEx            // Extended get window owner
+NtUserSetWindowParent             // Set window parent
+NtUserGetWindowParent             // Get window parent
+NtUserSetWindowParentEx           // Extended set window parent
+NtUserGetWindowParentEx           // Extended get window parent
+NtUserSetWindowChildren           // Set window children
+NtUserGetWindowChildren           // Get window children
+NtUserSetWindowChildrenEx         // Extended set window children
+NtUserGetWindowChildrenEx         // Extended get window children
+NtUserSetWindowSiblings           // Set window siblings
+NtUserGetWindowSiblings           // Get window siblings
+NtUserSetWindowSiblingsEx         // Extended set window siblings
+NtUserGetWindowSiblingsEx         // Extended get window siblings
+NtUserSetWindowDescendants        // Set window descendants
+NtUserGetWindowDescendants        // Get window descendants
+NtUserSetWindowDescendantsEx      // Extended set window descendants
+NtUserGetWindowDescendantsEx      // Extended get window descendants
+NtUserSetWindowAncestors          // Set window ancestors
+NtUserGetWindowAncestors          // Get window ancestors
+NtUserSetWindowAncestorsEx        // Extended set window ancestors
+NtUserGetWindowAncestorsEx        // Extended get window ancestors
+NtUserSetWindowTree               // Set window tree
+NtUserGetWindowTree               // Get window tree
+NtUserSetWindowTreeEx             // Extended set window tree
+NtUserGetWindowTreeEx             // Extended get window tree
+NtUserSetWindowZOrder             // Set window Z-order
+NtUserGetWindowZOrder             // Get window Z-order
+NtUserSetWindowZOrderEx           // Extended set window Z-order
+NtUserGetWindowZOrderEx           // Extended get window Z-order
+NtUserSetWindowFocus              // Set window focus
+NtUserGetWindowFocus              // Get window focus
+NtUserSetWindowFocusEx            // Extended set window focus
+NtUserGetWindowFocusEx            // Extended get window focus
+NtUserSetWindowActive             // Set window active
+NtUserGetWindowActive             // Get window active
+NtUserSetWindowActiveEx           // Extended set window active
+NtUserGetWindowActiveEx           // Extended get window active
+NtUserSetWindowEnabled            // Set window enabled
+NtUserGetWindowEnabled            // Get window enabled
+NtUserSetWindowEnabledEx          // Extended set window enabled
+NtUserGetWindowEnabledEx          // Extended get window enabled
+NtUserSetWindowVisible            // Set window visible
+NtUserGetWindowVisible            // Get window visible
+NtUserSetWindowVisibleEx          // Extended set window visible
+NtUserGetWindowVisibleEx          // Extended get window visible
+NtUserSetWindowTransparent        // Set window transparent
+NtUserGetWindowTransparent        // Get window transparent
+NtUserSetWindowTransparentEx      // Extended set window transparent
+NtUserGetWindowTransparentEx      // Extended get window transparent
+NtUserSetWindowLayered            // Set window layered
+NtUserGetWindowLayered            // Get window layered
+NtUserSetWindowLayeredEx          // Extended set window layered
+NtUserGetWindowLayeredEx          // Extended get window layered
+NtUserSetWindowAlpha              // Set window alpha
+NtUserGetWindowAlpha              // Get window alpha
+NtUserSetWindowAlphaEx            // Extended set window alpha
+NtUserGetWindowAlphaEx            // Extended get window alpha
+NtUserSetWindowColorKey           // Set window color key
+NtUserGetWindowColorKey           // Get window color key
+NtUserSetWindowColorKeyEx         // Extended set window color key
+NtUserGetWindowColorKeyEx         // Extended get window color key
+NtUserSetWindowClip               // Set window clip
+NtUserGetWindowClip               // Get window clip
+NtUserSetWindowClipEx             // Extended set window clip
+NtUserGetWindowClipEx             // Extended get window clip
+NtUserSetWindowRegion             // Set window region
+NtUserGetWindowRegion             // Get window region
+NtUserSetWindowRegionEx           // Extended set window region
+NtUserGetWindowRegionEx           // Extended get window region
+NtUserSetWindowUpdateRegion       // Set window update region
+NtUserGetWindowUpdateRegion       // Get window update region
+NtUserSetWindowUpdateRegionEx     // Extended set window update region
+NtUserGetWindowUpdateRegionEx     // Extended get window update region
+NtUserSetWindowInvalidateRegion   // Set window invalidate region
+NtUserGetWindowInvalidateRegion   // Get window invalidate region
+NtUserSetWindowInvalidateRegionEx // Extended set window invalidate region
+NtUserGetWindowInvalidateRegionEx // Extended get window invalidate region
+NtUserSetWindowRedrawRegion       // Set window redraw region
+NtUserGetWindowRedrawRegion       // Get window redraw region
+NtUserSetWindowRedrawRegionEx     // Extended set window redraw region
+NtUserGetWindowRedrawRegionEx     // Extended get window redraw region
+NtUserSetWindowPaintRegion        // Set window paint region
+NtUserGetWindowPaintRegion        // Get window paint region
+NtUserSetWindowPaintRegionEx      // Extended set window paint region
+NtUserGetWindowPaintRegionEx      // Extended get window paint region
+NtUserSetWindowScrollRegion       // Set window scroll region
+NtUserGetWindowScrollRegion       // Get window scroll region
+NtUserSetWindowScrollRegionEx     // Extended set window scroll region
+NtUserGetWindowScrollRegionEx     // Extended get window scroll region
+NtUserSetWindowMoveRegion         // Set window move region
+NtUserGetWindowMoveRegion         // Get window move region
+NtUserSetWindowMoveRegionEx       // Extended set window move region
+NtUserGetWindowMoveRegionEx       // Extended get window move region
+NtUserSetWindowSizeRegion         // Set window size region
+NtUserGetWindowSizeRegion         // Get window size region
+NtUserSetWindowSizeRegionEx       // Extended set window size region
+NtUserGetWindowSizeRegionEx       // Extended get window size region
