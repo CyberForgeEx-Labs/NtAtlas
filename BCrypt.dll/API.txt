@@ -1,0 +1,78 @@
+BCryptCreateHashInternal          // Internal hash creation
+BCryptHashDataInternal            // Internal hash data
+BCryptFinishHashInternal          // Internal hash finish
+BCryptDuplicateHashInternal       // Internal hash duplication
+BCryptDestroyHashInternal         // Internal hash destruction
+BCryptCreateKeyInternal           // Internal key creation
+BCryptGenerateSymmetricKeyInternal // Internal symmetric key generation
+BCryptGenerateKeyPairInternal     // Internal key pair generation
+BCryptImportKeyInternal           // Internal key import
+BCryptImportKeyPairInternal       // Internal key pair import
+BCryptExportKeyInternal           // Internal key export
+BCryptExportKeyPairInternal       // Internal key pair export
+BCryptFinalizeKeyPairInternal     // Internal key pair finalization
+BCryptDestroyKeyInternal          // Internal key destruction
+BCryptEncryptInternal             // Internal encryption
+BCryptDecryptInternal             // Internal decryption
+BCryptSignHashInternal            // Internal hash signing
+BCryptVerifySignatureInternal     // Internal signature verification
+BCryptSecretAgreementInternal     // Internal secret agreement
+BCryptDeriveKeyInternal           // Internal key derivation
+BCryptKeyDerivationInternal       // Internal key derivation
+BCryptCreateSecretInternal        // Internal secret creation
+BCryptDeriveKeyMaterialInternal   // Internal key material derivation
+BCryptKeyDerivationKeyInternal    // Internal key derivation key
+BCryptSetPropertyInternal         // Internal property set
+BCryptGetPropertyInternal         // Internal property get
+BCryptCloseAlgorithmProviderInternal // Internal algorithm provider close
+BCryptEnumAlgorithmsInternal      // Internal algorithm enumeration
+BCryptEnumProvidersInternal       // Internal provider enumeration
+BCryptGetFipsAlgorithmModeInternal // Internal FIPS mode get
+BCryptSetFipsAlgorithmModeInternal // Internal FIPS mode set
+BCryptGenRandomInternal           // Internal random generation
+BCryptGenRandomExInternal         // Extended internal random generation
+BCryptDeriveKeyCapiInternal       // Internal CAPI key derivation
+BCryptDeriveKeyPBKDF2Internal     // Internal PBKDF2 key derivation
+BCryptHashInternal                // Internal hash operation
+BCryptHashDataExInternal          // Extended internal hash data
+BCryptFinishHashExInternal        // Extended internal hash finish
+BCryptDuplicateHashExInternal     // Extended internal hash duplication
+BCryptDestroyHashExInternal       // Extended internal hash destruction
+BCryptCreateKeyExInternal         // Extended internal key creation
+BCryptGenerateSymmetricKeyExInternal // Extended internal symmetric key
+BCryptGenerateKeyPairExInternal   // Extended internal key pair
+BCryptImportKeyExInternal         // Extended internal key import
+BCryptImportKeyPairExInternal     // Extended internal key pair import
+BCryptExportKeyExInternal         // Extended internal key export
+BCryptExportKeyPairExInternal     // Extended internal key pair export
+BCryptFinalizeKeyPairExInternal   // Extended internal key pair finalization
+BCryptDestroyKeyExInternal        // Extended internal key destruction
+BCryptEncryptExInternal           // Extended internal encryption
+BCryptDecryptExInternal           // Extended internal decryption
+BCryptSignHashExInternal          // Extended internal hash signing
+BCryptVerifySignatureExInternal   // Extended internal signature verification
+BCryptSecretAgreementExInternal   // Extended internal secret agreement
+BCryptDeriveKeyExInternal         // Extended internal key derivation
+BCryptKeyDerivationExInternal     // Extended internal key derivation
+BCryptCreateSecretExInternal      // Extended internal secret creation
+BCryptDeriveKeyMaterialExInternal // Extended internal key material
+BCryptKeyDerivationKeyExInternal  // Extended internal key derivation key
+BCryptSetPropertyExInternal       // Extended internal property set
+BCryptGetPropertyExInternal       // Extended internal property get
+BCryptCloseAlgorithmProviderExInternal // Extended internal provider close
+BCryptEnumAlgorithmsExInternal    // Extended internal algorithm enumeration
+BCryptEnumProvidersExInternal     // Extended internal provider enumeration
+BCryptGetFipsAlgorithmModeExInternal // Extended internal FIPS mode
+BCryptSetFipsAlgorithmModeExInternal // Extended internal FIPS mode
+BCryptGenRandomEx2Internal        // Extended internal random generation
+BCryptDeriveKeyCapiExInternal     // Extended internal CAPI derivation
+BCryptDeriveKeyPBKDF2ExInternal   // Extended internal PBKDF2 derivation
+BCryptHashExInternal              // Extended internal hash
+BCryptCreateContextInternal       // Internal context creation
+BCryptDeleteContextInternal       // Internal context deletion
+BCryptEnumContextsInternal        // Internal context enumeration
+BCryptSetContextFunctionPropertyInternal // Internal context property set
+BCryptQueryContextFunctionPropertyInternal // Internal context property query
+BCryptEnumContextFunctionProvidersInternal // Internal provider enumeration
+BCryptEnumContextFunctionsInternal // Internal function enumeration
+BCryptEnumRegisteredProvidersInternal // Internal registered provider enumeration
