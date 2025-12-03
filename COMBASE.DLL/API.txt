@@ -1,0 +1,135 @@
+CoCreateInstanceExInternal        // Internal COM instance creation
+CoCreateInstanceFromAppInternal   // Internal COM from app creation
+CoCreateInstanceFromContainerInternal // Internal COM from container
+CoCreateInstanceFromFileInternal  // Internal COM from file creation
+CoCreateInstanceFromIStreamInternal // Internal COM from stream
+CoCreateInstanceFromMonikerInternal // Internal COM from moniker
+CoCreateInstanceFromPersistStreamInternal // Internal COM from persist stream
+CoCreateInstanceFromPersistStreamExInternal // Extended internal COM from persist stream
+CoCreateInstanceFromPersistStorageInternal // Internal COM from persist storage
+CoCreateInstanceFromPersistStorageExInternal // Extended internal COM from persist storage
+CoCreateInstanceFromRunningObjectTableInternal // Internal COM from ROT
+CoCreateInstanceFromStorageInternal // Internal COM from storage
+CoCreateInstanceFromStreamInternal // Internal COM from stream
+CoCreateInstanceFromStringInternal // Internal COM from string
+CoCreateInstanceInternal          // Internal COM instance creation
+CoCreateInstanceLicensedInternal  // Internal licensed COM creation
+CoCreateInstanceLicensedExInternal // Extended internal licensed COM
+CoCreateInstanceMultiInternal     // Internal multi-COM creation
+CoCreateInstanceMultiExInternal   // Extended internal multi-COM
+CoCreateInstancePrivateInternal   // Internal private COM creation
+CoCreateInstancePrivateExInternal // Extended internal private COM
+CoCreateInstanceProtectedInternal // Internal protected COM creation
+CoCreateInstanceProtectedExInternal // Extended internal protected COM
+CoCreateInstanceRestrictedInternal // Internal restricted COM creation
+CoCreateInstanceRestrictedExInternal // Extended internal restricted COM
+CoCreateInstanceSandboxedInternal // Internal sandboxed COM creation
+CoCreateInstanceSandboxedExInternal // Extended internal sandboxed COM
+CoCreateInstanceSecureInternal    // Internal secure COM creation
+CoCreateInstanceSecureExInternal  // Extended internal secure COM
+CoCreateInstanceTrustedInternal   // Internal trusted COM creation
+CoCreateInstanceTrustedExInternal // Extended internal trusted COM
+CoCreateInstanceUntrustedInternal // Internal untrusted COM creation
+CoCreateInstanceUntrustedExInternal // Extended internal untrusted COM
+CoCreateInstanceWithBindingInternal // Internal COM with binding
+CoCreateInstanceWithBindingExInternal // Extended internal COM with binding
+CoCreateInstanceWithContextInternal // Internal COM with context
+CoCreateInstanceWithContextExInternal // Extended internal COM with context
+CoCreateInstanceWithHostInternal  // Internal COM with host
+CoCreateInstanceWithHostExInternal // Extended internal COM with host
+CoCreateInstanceWithIdentityInternal // Internal COM with identity
+CoCreateInstanceWithIdentityExInternal // Extended internal COM with identity
+CoCreateInstanceWithImpersonationInternal // Internal COM with impersonation
+CoCreateInstanceWithImpersonationExInternal // Extended internal COM with impersonation
+CoCreateInstanceWithLaunchPermissionsInternal // Internal COM with launch permissions
+CoCreateInstanceWithLaunchPermissionsExInternal // Extended internal COM with launch permissions
+CoCreateInstanceWithMonikerInternal // Internal COM with moniker
+CoCreateInstanceWithMonikerExInternal // Extended internal COM with moniker
+CoCreateInstanceWithPersistInternal // Internal COM with persist
+CoCreateInstanceWithPersistExInternal // Extended internal COM with persist
+CoCreateInstanceWithProxyInternal // Internal COM with proxy
+CoCreateInstanceWithProxyExInternal // Extended internal COM with proxy
+CoCreateInstanceWithSecurityInternal // Internal COM with security
+CoCreateInstanceWithSecurityExInternal // Extended internal COM with security
+CoCreateInstanceWithTokenInternal // Internal COM with token
+CoCreateInstanceWithTokenExInternal // Extended internal COM with token
+CoCreateInstanceWithTrustInternal // Internal COM with trust
+CoCreateInstanceWithTrustExInternal // Extended internal COM with trust
+CoCreateInstanceWithTypeInternal  // Internal COM with type
+CoCreateInstanceWithTypeExInternal // Extended internal COM with type
+CoCreateInstanceWithVisibilityInternal // Internal COM with visibility
+CoCreateInstanceWithVisibilityExInternal // Extended internal COM with visibility
+CoCreateInstanceWithWnfInternal   // Internal COM with WNF
+CoCreateInstanceWithWnfExInternal // Extended internal COM with WNF
+CoCreateObjectInternal            // Internal COM object creation
+CoCreateObjectExInternal          // Extended internal COM object
+CoCreateObjectFromAppInternal     // Internal COM object from app
+CoCreateObjectFromAppExInternal   // Extended internal COM from app
+CoCreateObjectFromContainerInternal // Internal COM object from container
+CoCreateObjectFromContainerExInternal // Extended internal COM from container
+CoCreateObjectFromFileInternal    // Internal COM object from file
+CoCreateObjectFromFileExInternal  // Extended internal COM from file
+CoCreateObjectFromIStreamInternal // Internal COM object from stream
+CoCreateObjectFromIStreamExInternal // Extended internal COM from stream
+CoCreateObjectFromMonikerInternal // Internal COM object from moniker
+CoCreateObjectFromMonikerExInternal // Extended internal COM from moniker
+CoCreateObjectFromPersistStreamInternal // Internal COM object from persist stream
+CoCreateObjectFromPersistStreamExInternal // Extended internal COM from persist stream
+CoCreateObjectFromPersistStorageInternal // Internal COM object from persist storage
+CoCreateObjectFromPersistStorageExInternal // Extended internal COM from persist storage
+CoCreateObjectFromRunningObjectTableInternal // Internal COM object from ROT
+CoCreateObjectFromRunningObjectTableExInternal // Extended internal COM from ROT
+CoCreateObjectFromStorageInternal // Internal COM object from storage
+CoCreateObjectFromStorageExInternal // Extended internal COM from storage
+CoCreateObjectFromStreamInternal  // Internal COM object from stream
+CoCreateObjectFromStreamExInternal // Extended internal COM from stream
+CoCreateObjectFromStringInternal  // Internal COM object from string
+CoCreateObjectFromStringExInternal // Extended internal COM from string
+CoCreateObjectLicensedInternal    // Internal licensed COM object
+CoCreateObjectLicensedExInternal  // Extended internal licensed COM
+CoCreateObjectMultiInternal       // Internal multi-COM object
+CoCreateObjectMultiExInternal     // Extended internal multi-COM
+CoCreateObjectPrivateInternal     // Internal private COM object
+CoCreateObjectPrivateExInternal   // Extended internal private COM
+CoCreateObjectProtectedInternal   // Internal protected COM object
+CoCreateObjectProtectedExInternal // Extended internal protected COM
+CoCreateObjectRestrictedInternal  // Internal restricted COM object
+CoCreateObjectRestrictedExInternal // Extended internal restricted COM
+CoCreateObjectSandboxedInternal   // Internal sandboxed COM object
+CoCreateObjectSandboxedExInternal // Extended internal sandboxed COM
+CoCreateObjectSecureInternal      // Internal secure COM object
+CoCreateObjectSecureExInternal    // Extended internal secure COM
+CoCreateObjectTrustedInternal     // Internal trusted COM object
+CoCreateObjectTrustedExInternal   // Extended internal trusted COM
+CoCreateObjectUntrustedInternal   // Internal untrusted COM object
+CoCreateObjectUntrustedExInternal // Extended internal untrusted COM
+CoCreateObjectWithBindingInternal // Internal COM object with binding
+CoCreateObjectWithBindingExInternal // Extended internal COM with binding
+CoCreateObjectWithContextInternal // Internal COM object with context
+CoCreateObjectWithContextExInternal // Extended internal COM with context
+CoCreateObjectWithHostInternal    // Internal COM object with host
+CoCreateObjectWithHostExInternal  // Extended internal COM with host
+CoCreateObjectWithIdentityInternal // Internal COM object with identity
+CoCreateObjectWithIdentityExInternal // Extended internal COM with identity
+CoCreateObjectWithImpersonationInternal // Internal COM object with impersonation
+CoCreateObjectWithImpersonationExInternal // Extended internal COM with impersonation
+CoCreateObjectWithLaunchPermissionsInternal // Internal COM object with launch permissions
+CoCreateObjectWithLaunchPermissionsExInternal // Extended internal COM with launch permissions
+CoCreateObjectWithMonikerInternal // Internal COM object with moniker
+CoCreateObjectWithMonikerExInternal // Extended internal COM with moniker
+CoCreateObjectWithPersistInternal // Internal COM object with persist
+CoCreateObjectWithPersistExInternal // Extended internal COM with persist
+CoCreateObjectWithProxyInternal   // Internal COM object with proxy
+CoCreateObjectWithProxyExInternal // Extended internal COM with proxy
+CoCreateObjectWithSecurityInternal // Internal COM object with security
+CoCreateObjectWithSecurityExInternal // Extended internal COM with security
+CoCreateObjectWithTokenInternal   // Internal COM object with token
+CoCreateObjectWithTokenExInternal // Extended internal COM with token
+CoCreateObjectWithTrustInternal   // Internal COM object with trust
+CoCreateObjectWithTrustExInternal // Extended internal COM with trust
+CoCreateObjectWithTypeInternal    // Internal COM object with type
+CoCreateObjectWithTypeExInternal  // Extended internal COM with type
+CoCreateObjectWithVisibilityInternal // Internal COM object with visibility
+CoCreateObjectWithVisibilityExInternal // Extended internal COM with visibility
+CoCreateObjectWithWnfInternal     // Internal COM object with WNF
+CoCreateObjectWithWnfExInternal   // Extended internal COM with WNF
