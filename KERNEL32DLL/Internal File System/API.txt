@@ -1,0 +1,75 @@
+BasepCreateFileEx                 // Extended file creation
+BasepOpenFileEx                   // Extended file opening
+BasepDeleteFile                   // Delete file
+BasepRenameFile                   // Rename file
+BasepReplaceFile                  // Replace file
+BasepLockFile                     // Lock file
+BasepUnlockFile                   // Unlock file
+BasepQueryDirectoryFileEx         // Extended directory query
+BasepQueryDirectoryFile           // Directory query
+BasepNotifyChangeDirectoryFile    // Directory change notification
+BasepSetInformationFileEx         // Extended file information set
+BasepQueryInformationFileEx       // Extended file information query
+BasepFsControlFile                // File system control
+BasepDeviceIoControlFile          // Device I/O control
+BasepReadFileScatter              // Scatter read
+BasepWriteFileGather              // Gather write
+BasepReadFileEx                   // Extended read
+BasepWriteFileEx                  // Extended write
+BasepCancelIoFile                 // Cancel I/O
+BasepCancelIoFileEx               // Extended I/O cancellation
+BasepCreateMailslotFile           // Create mailslot file
+BasepQueryEaFile                  // Query extended attributes
+BasepSetEaFile                    // Set extended attributes
+BasepQueryQuotaInformationFile    // Query quota information
+BasepSetQuotaInformationFile      // Set quota information
+BasepQueryVolumeInformationFile   // Query volume information
+BasepSetVolumeInformationFile     // Set volume information
+BasepQuerySecurityFile            // Query file security
+BasepSetSecurityFile              // Set file security
+BasepQueryFullAttributesFile      // Query full attributes
+BasepCreateNamedPipeFile          // Create named pipe file
+BasepCreatePagingFile             // Create paging file
+BasepExtendPagingFile             // Extend paging file
+BasepQueryPagingFileInformation   // Query paging file info
+BasepSetPagingFileInformation     // Set paging file info
+BasepCreateSymbolicLinkObject     // Create symbolic link
+BasepOpenSymbolicLinkObject       // Open symbolic link
+BasepQuerySymbolicLinkObject      // Query symbolic link
+BasepCreateMountPoint             // Create mount point
+BasepDeleteMountPoint             // Delete mount point
+BasepQueryMountPoint              // Query mount point
+BasepSetMountPoint                // Set mount point
+BasepCreateVolumeMountPoint       // Create volume mount point
+BasepDeleteVolumeMountPoint       // Delete volume mount point
+BasepQueryVolumeMountPoint        // Query volume mount point
+BasepSetVolumeMountPoint          // Set volume mount point
+BasepCreateReparsePoint           // Create reparse point
+BasepDeleteReparsePoint           // Delete reparse point
+BasepQueryReparsePoint            // Query reparse point
+BasepSetReparsePoint              // Set reparse point
+BasepCreateFileSystemControlFile  // Create file system control file
+BasepOpenFileSystemControlFile    // Open file system control file
+BasepQueryFileSystemControlFile   // Query file system control
+BasepSetFileSystemControlFile     // Set file system control
+BasepCreateTemporaryFile          // Create temporary file
+BasepOpenTemporaryFile            // Open temporary file
+BasepQueryTemporaryFile           // Query temporary file
+BasepSetTemporaryFile             // Set temporary file
+BasepCreateTransactionalFile      // Create transactional file
+BasepOpenTransactionalFile        // Open transactional file
+BasepCommitTransactionalFile      // Commit transactional file
+BasepRollbackTransactionalFile    // Rollback transactional file
+BasepSaveTransactionalFile        // Save transactional file
+BasepRestoreTransactionalFile     // Restore transactional file
+BasepCreateIoRing                 // Create I/O ring
+BasepOpenIoRing                   // Open I/O ring
+BasepSubmitIoRing                 // Submit I/O to ring
+BasepCancelIoRing                 // Cancel I/O ring
+BasepQueryIoRing                  // Query I/O ring
+BasepSetIoRing                    // Set I/O ring
+BasepCreateFileHandle             // Create file handle
+BasepOpenFileHandle               // Open file handle
+BasepDuplicateFileHandle          // Duplicate file handle
+BasepQueryFileHandle              // Query file handle
+BasepSetFileHandle                // Set file handle
