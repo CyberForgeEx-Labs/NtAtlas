@@ -1,0 +1,150 @@
+InternalCreateWindowEx            // Internal window creation
+InternalDestroyWindow             // Internal window destruction
+InternalShowWindow                // Internal window show
+InternalSetWindowPos              // Internal window position
+InternalGetWindowRect             // Internal window rectangle
+InternalGetClientRect             // Internal client rectangle
+InternalAdjustWindowRectEx        // Internal window rectangle adjustment
+InternalSetWindowLong             // Internal window long value
+InternalGetWindowLong             // Internal window long value
+InternalSetWindowLongPtr          // Internal window long pointer
+InternalGetWindowLongPtr          // Internal window long pointer
+InternalSetClassLong              // Internal class long value
+InternalGetClassLong              // Internal class long value
+InternalSetClassLongPtr           // Internal class long pointer
+InternalGetClassLongPtr           // Internal class long pointer
+InternalSetWindowText             // Internal window text
+InternalGetWindowText             // Internal window text
+InternalGetWindowTextLength       // Internal window text length
+InternalSetWindowWord             // Internal window word
+InternalGetWindowWord             // Internal window word
+InternalSetClassWord              // Internal class word
+InternalGetClassWord              // Internal class word
+InternalSetWindowRgn              // Internal window region
+InternalGetWindowRgn              // Internal window region
+InternalSetWindowRgnEx            // Extended internal window region
+InternalGetWindowRgnEx            // Extended internal window region
+InternalSetWindowPlacement        // Internal window placement
+InternalGetWindowPlacement        // Internal window placement
+InternalSetWindowPlacementEx      // Extended internal window placement
+InternalGetWindowPlacementEx      // Extended internal window placement
+InternalSetWindowDisplayAffinity  // Internal window display affinity
+InternalGetWindowDisplayAffinity  // Internal window display affinity
+InternalSetWindowDisplayAffinityEx // Extended internal window display affinity
+InternalGetWindowDisplayAffinityEx // Extended internal window display affinity
+InternalSetWindowCompositionAttribute // Internal window composition attribute
+InternalGetWindowCompositionAttribute // Internal window composition attribute
+InternalSetWindowCompositionAttributeEx // Extended internal window composition
+InternalGetWindowCompositionAttributeEx // Extended internal window composition
+InternalSetWindowAttribute        // Internal window attribute
+InternalGetWindowAttribute        // Internal window attribute
+InternalSetWindowAttributeEx      // Extended internal window attribute
+InternalGetWindowAttributeEx      // Extended internal window attribute
+InternalSetWindowStyle            // Internal window style
+InternalGetWindowStyle            // Internal window style
+InternalSetWindowStyleEx          // Extended internal window style
+InternalGetWindowStyleEx          // Extended internal window style
+InternalSetWindowExStyle          // Internal window extended style
+InternalGetWindowExStyle          // Internal window extended style
+InternalSetWindowExStyleEx        // Extended internal window extended style
+InternalGetWindowExStyleEx        // Extended internal window extended style
+InternalSetWindowOwner            // Internal window owner
+InternalGetWindowOwner            // Internal window owner
+InternalSetWindowOwnerEx          // Extended internal window owner
+InternalGetWindowOwnerEx          // Extended internal window owner
+InternalSetWindowParent           // Internal window parent
+InternalGetWindowParent           // Internal window parent
+InternalSetWindowParentEx         // Extended internal window parent
+InternalGetWindowParentEx         // Extended internal window parent
+InternalSetWindowChildren         // Internal window children
+InternalGetWindowChildren         // Internal window children
+InternalSetWindowChildrenEx       // Extended internal window children
+InternalGetWindowChildrenEx       // Extended internal window children
+InternalSetWindowSiblings         // Internal window siblings
+InternalGetWindowSiblings         // Internal window siblings
+InternalSetWindowSiblingsEx       // Extended internal window siblings
+InternalGetWindowSiblingsEx       // Extended internal window siblings
+InternalSetWindowDescendants      // Internal window descendants
+InternalGetWindowDescendants      // Internal window descendants
+InternalSetWindowDescendantsEx    // Extended internal window descendants
+InternalGetWindowDescendantsEx    // Extended internal window descendants
+InternalSetWindowAncestors        // Internal window ancestors
+InternalGetWindowAncestors        // Internal window ancestors
+InternalSetWindowAncestorsEx      // Extended internal window ancestors
+InternalGetWindowAncestorsEx      // Extended internal window ancestors
+InternalSetWindowTree             // Internal window tree
+InternalGetWindowTree             // Internal window tree
+InternalSetWindowTreeEx           // Extended internal window tree
+InternalGetWindowTreeEx           // Extended internal window tree
+InternalSetWindowZOrder           // Internal window Z-order
+InternalGetWindowZOrder           // Internal window Z-order
+InternalSetWindowZOrderEx         // Extended internal window Z-order
+InternalGetWindowZOrderEx         // Extended internal window Z-order
+InternalSetWindowFocus            // Internal window focus
+InternalGetWindowFocus            // Internal window focus
+InternalSetWindowFocusEx          // Extended internal window focus
+InternalGetWindowFocusEx          // Extended internal window focus
+InternalSetWindowActive           // Internal window active
+InternalGetWindowActive           // Internal window active
+InternalSetWindowActiveEx         // Extended internal window active
+InternalGetWindowActiveEx         // Extended internal window active
+InternalSetWindowEnabled          // Internal window enabled
+InternalGetWindowEnabled          // Internal window enabled
+InternalSetWindowEnabledEx        // Extended internal window enabled
+InternalGetWindowEnabledEx        // Extended internal window enabled
+InternalSetWindowVisible          // Internal window visible
+InternalGetWindowVisible          // Internal window visible
+InternalSetWindowVisibleEx        // Extended internal window visible
+InternalGetWindowVisibleEx        // Extended internal window visible
+InternalSetWindowTransparent      // Internal window transparent
+InternalGetWindowTransparent      // Internal window transparent
+InternalSetWindowTransparentEx    // Extended internal window transparent
+InternalGetWindowTransparentEx    // Extended internal window transparent
+InternalSetWindowLayered          // Internal window layered
+InternalGetWindowLayered          // Internal window layered
+InternalSetWindowLayeredEx        // Extended internal window layered
+InternalGetWindowLayeredEx        // Extended internal window layered
+InternalSetWindowAlpha            // Internal window alpha
+InternalGetWindowAlpha            // Internal window alpha
+InternalSetWindowAlphaEx          // Extended internal window alpha
+InternalGetWindowAlphaEx          // Extended internal window alpha
+InternalSetWindowColorKey         // Internal window color key
+InternalGetWindowColorKey         // Internal window color key
+InternalSetWindowColorKeyEx       // Extended internal window color key
+InternalGetWindowColorKeyEx       // Extended internal window color key
+InternalSetWindowClip             // Internal window clip
+InternalGetWindowClip             // Internal window clip
+InternalSetWindowClipEx           // Extended internal window clip
+InternalGetWindowClipEx           // Extended internal window clip
+InternalSetWindowRegion           // Internal window region
+InternalGetWindowRegion           // Internal window region
+InternalSetWindowRegionEx         // Extended internal window region
+InternalGetWindowRegionEx         // Extended internal window region
+InternalSetWindowUpdateRegion     // Internal window update region
+InternalGetWindowUpdateRegion     // Internal window update region
+InternalSetWindowUpdateRegionEx   // Extended internal window update region
+InternalGetWindowUpdateRegionEx   // Extended internal window update region
+InternalSetWindowInvalidateRegion // Internal window invalidate region
+InternalGetWindowInvalidateRegion // Internal window invalidate region
+InternalSetWindowInvalidateRegionEx // Extended internal window invalidate region
+InternalGetWindowInvalidateRegionEx // Extended internal window invalidate region
+InternalSetWindowRedrawRegion     // Internal window redraw region
+InternalGetWindowRedrawRegion     // Internal window redraw region
+InternalSetWindowRedrawRegionEx   // Extended internal window redraw region
+InternalGetWindowRedrawRegionEx   // Extended internal window redraw region
+InternalSetWindowPaintRegion      // Internal window paint region
+InternalGetWindowPaintRegion      // Internal window paint region
+InternalSetWindowPaintRegionEx    // Extended internal window paint region
+InternalGetWindowPaintRegionEx    // Extended internal window paint region
+InternalSetWindowScrollRegion     // Internal window scroll region
+InternalGetWindowScrollRegion     // Internal window scroll region
+InternalSetWindowScrollRegionEx   // Extended internal window scroll region
+InternalGetWindowScrollRegionEx   // Extended internal window scroll region
+InternalSetWindowMoveRegion       // Internal window move region
+InternalGetWindowMoveRegion       // Internal window move region
+InternalSetWindowMoveRegionEx     // Extended internal window move region
+InternalGetWindowMoveRegionEx     // Extended internal window move region
+InternalSetWindowSizeRegion       // Internal window size region
+InternalGetWindowSizeRegion       // Internal window size region
+InternalSetWindowSizeRegionEx     // Extended internal window size region
+InternalGetWindowSizeRegionEx     // Extended internal window size region
