@@ -1,0 +1,83 @@
+NtCreateTokenEx                   // Extended token creation
+NtFilterToken                     // Filter token
+NtCompareTokens                   // Compare tokens
+NtAccessCheckByType               // Type-based access check
+NtAccessCheckByTypeResultList     // Type-based access check with result list
+NtPrivilegeCheck                  // Privilege check
+NtPrivilegedServiceAuditAlarm     // Privileged service audit
+NtPrivilegeObjectAuditAlarm       // Privilege object audit
+NtAdjustPrivilegesToken           // Adjust token privileges
+NtAdjustGroupsToken               // Adjust token groups
+NtQuerySecurityObject             // Query object security
+NtSetSecurityObject               // Set object security
+NtQuerySecurityToken              // Query token security
+NtSetSecurityToken                // Set token security
+NtCreateLowBoxToken               // Create low-integrity token
+NtCreateAppContainerToken         // Create AppContainer token
+NtQueryInformationToken           // Query token information
+NtSetInformationToken             // Set token information
+NtDuplicateTokenEx                // Extended token duplication
+NtOpenProcessTokenEx              // Extended process token open
+NtOpenThreadTokenEx               // Extended thread token open
+NtImpersonateAnonymousToken       // Impersonate anonymous token
+NtImpersonateSelf                 // Impersonate self
+NtImpersonateThread               // Impersonate thread
+NtRevertToSelf                    // Revert to self
+NtQueryMandatoryPolicy            // Query mandatory policy
+NtSetMandatoryPolicy              // Set mandatory policy
+NtQueryIntegrityPolicy            // Query integrity policy
+NtSetIntegrityPolicy              // Set integrity policy
+NtQueryTrustLevel                 // Query trust level
+NtSetTrustLevel                   // Set trust level
+NtQuerySid                        // Query SID information
+NtSetSid                          // Set SID information
+NtQueryAcl                        // Query ACL information
+NtSetAcl                          // Set ACL information
+NtQuerySecurityDescriptor         // Query security descriptor
+NtSetSecurityDescriptor           // Set security descriptor
+NtQueryAuditPolicy                // Query audit policy
+NtSetAuditPolicy                  // Set audit policy
+NtQueryAuditEvent                 // Query audit event
+NtSetAuditEvent                   // Set audit event
+NtQueryAuditLog                   // Query audit log
+NtSetAuditLog                     // Set audit log
+NtQueryAuditUser                  // Query audit user
+NtSetAuditUser                    // Set audit user
+NtQueryAuditComputer              // Query audit computer
+NtSetAuditComputer                // Set audit computer
+NtQueryAuditObject                // Query audit object
+NtSetAuditObject                  // Set audit object
+NtQueryAuditSubject               // Query audit subject
+NtSetAuditSubject                 // Set audit subject
+NtQueryAuditTarget                // Query audit target
+NtSetAuditTarget                  // Set audit target
+NtQueryAuditTrail                 // Query audit trail
+NtSetAuditTrail                   // Set audit trail
+NtQueryAuditCategory              // Query audit category
+NtSetAuditCategory                // Set audit category
+NtQueryAuditSubcategory           // Query audit subcategory
+NtSetAuditSubcategory             // Set audit subcategory
+NtQueryAuditPolicyRule            // Query audit policy rule
+NtSetAuditPolicyRule              // Set audit policy rule
+NtQueryAuditRule                  // Query audit rule
+NtSetAuditRule                    // Set audit rule
+NtCreateAuditPolicy               // Create audit policy
+NtOpenAuditPolicy                 // Open audit policy
+NtQueryAuditPolicyEx              // Extended audit policy query
+NtSetAuditPolicyEx                // Extended audit policy set
+NtCreateSecurityDescriptor        // Create security descriptor
+NtOpenSecurityDescriptor          // Open security descriptor
+NtQuerySecurityDescriptorEx       // Extended security descriptor query
+NtSetSecurityDescriptorEx         // Extended security descriptor set
+NtCreateAcl                       // Create ACL
+NtOpenAcl                         // Open ACL
+NtQueryAclEx                      // Extended ACL query
+NtSetAclEx                        // Extended ACL set
+NtCreateSid                       // Create SID
+NtOpenSid                         // Open SID
+NtQuerySidEx                      // Extended SID query
+NtSetSidEx                        // Extended SID set
+NtCreateMandatoryPolicy           // Create mandatory policy
+NtOpenMandatoryPolicy             // Open mandatory policy
+NtQueryMandatoryPolicyEx          // Extended mandatory policy query
+NtSetMandatoryPolicyEx            // Extended mandatory policy set
