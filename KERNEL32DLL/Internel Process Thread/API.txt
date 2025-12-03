@@ -1,0 +1,92 @@
+BasepCreateProcessInternalW       // Internal process creation
+BasepCreateProcessAsUserW         // Internal CreateProcessAsUser
+BasepCreateProcessWithTokenW      // Internal CreateProcessWithToken
+BasepCreateProcessWithLogonW      // Internal CreateProcessWithLogon
+BasepInitializeProcess            // Process initialization
+BasepInitializeThread             // Thread initialization
+BasepTerminateProcess             // Process termination
+BasepTerminateThread              // Thread termination
+BasepGetCurrentProcessId          // Get current process ID
+BasepGetCurrentThreadId           // Get current thread ID
+BasepGetProcessIdOfThread         // Get process ID from thread
+BasepGetThreadIdOfProcess         // Get thread ID from process
+BasepOpenProcess                  // Open process handle
+BasepOpenThread                   // Open thread handle
+BasepDuplicateHandle              // Duplicate handle
+BasepCloseHandle                  // Close handle
+BasepGetHandleInformation         // Get handle information
+BasepSetHandleInformation         // Set handle information
+BasepGetProcessTimes              // Get process times
+BasepGetThreadTimes               // Get thread times
+BasepGetProcessIoCounters         // Get process I/O counters
+BasepGetThreadIoCounters          // Get thread I/O counters
+BasepGetProcessAffinityMask       // Get process affinity
+BasepSetProcessAffinityMask       // Set process affinity
+BasepGetThreadAffinityMask        // Get thread affinity
+BasepSetThreadAffinityMask        // Set thread affinity
+BasepGetProcessPriorityBoost      // Get process priority boost
+BasepSetProcessPriorityBoost      // Set process priority boost
+BasepGetThreadPriorityBoost       // Get thread priority boost
+BasepSetThreadPriorityBoost       // Set thread priority boost
+BasepGetProcessWorkingSetSize     // Get process working set
+BasepSetProcessWorkingSetSize     // Set process working set
+BasepGetProcessHandleCount        // Get process handle count
+BasepGetProcessId                 // Get process ID
+BasepGetThreadId                  // Get thread ID
+BasepCreateJobObjectW             // Create job object
+BasepOpenJobObjectW               // Open job object
+BasepAssignProcessToJobObject     // Assign process to job
+BasepTerminateJobObject           // Terminate job object
+BasepQueryInformationJobObject    // Query job information
+BasepSetInformationJobObject      // Set job information
+BasepCreateJobSet                 // Create job set
+BasepAddJob                       // Add job to set
+BasepRemoveJob                    // Remove job from set
+BasepQueryJobSet                  // Query job set
+BasepSetJobSet                    // Set job set
+BasepCreateJobNotification        // Create job notification
+BasepSetJobNotification           // Set job notification
+BasepQueryJobNotification         // Query job notification
+BasepCreateJobCompletionPort      // Create job completion port
+BasepOpenJobCompletionPort        // Open job completion port
+BasepQueryJobCompletionPort       // Query job completion port
+BasepSetJobCompletionPort         // Set job completion port
+BasepCreateJobContainer           // Create job container
+BasepOpenJobContainer             // Open job container
+BasepQueryJobContainer            // Query job container
+BasepSetJobContainer              // Set job container
+BasepCreateJobSilo                // Create job silo
+BasepOpenJobSilo                  // Open job silo
+BasepTerminateJobSilo             // Terminate job silo
+BasepQueryJobSilo                 // Query job silo
+BasepSetJobSilo                   // Set job silo
+BasepAssignProcessToJobSilo       // Assign process to job silo
+BasepIsProcessInJobSilo           // Check if process in job silo
+BasepCreateJobSiloCompletionPort  // Create job silo completion port
+BasepOpenJobSiloCompletionPort    // Open job silo completion port
+BasepQueryJobSiloCompletionPort   // Query job silo completion port
+BasepSetJobSiloCompletionPort     // Set job silo completion port
+BasepCreateProcessStateChange     // Create process state change
+BasepOpenProcessStateChange       // Open process state change
+BasepSetProcessStateChange        // Set process state change
+BasepQueryProcessStateChange      // Query process state change
+BasepCreateThreadStateChange      // Create thread state change
+BasepOpenThreadStateChange        // Open thread state change
+BasepSetThreadStateChange         // Set thread state change
+BasepQueryThreadStateChange       // Query thread state change
+BasepCreateDebugObject            // Create debug object
+BasepOpenDebugObject              // Open debug object
+BasepCloseDebugObject             // Close debug object
+BasepWaitForDebugObject           // Wait for debug object
+BasepSignalDebugObject            // Signal debug object
+BasepQueryDebugFilterState        // Query debug filter state
+BasepSetDebugFilterState          // Set debug filter state
+BasepCreateProcessDebugPort       // Create process debug port
+BasepOpenProcessDebugPort         // Open process debug port
+BasepCloseProcessDebugPort        // Close process debug port
+BasepDebugProcess                 // Debug process
+BasepDebugThread                  // Debug thread
+BasepTerminateDebuggee            // Terminate debuggee
+BasepDetachDebuggee               // Detach debuggee
+BasepQueryDebuggerInformation     // Query debugger information
+BasepSetDebuggerInformation       // Set debugger information
