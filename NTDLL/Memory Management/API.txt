@@ -1,0 +1,197 @@
+NtAllocateVirtualMemoryEx         // Extended memory allocation with NUMA support
+NtAllocateReserveObject           // Reserve memory without committing
+NtAllocateUserPhysicalPagesEx     // Physical page allocation with extended flags
+NtMapUserPhysicalPagesScatter     // Scatter mapping of physical pages
+NtAllocateVirtualMemory64         // 64-bit specific allocation
+NtFreeVirtualMemory64
+NtProtectVirtualMemory64
+NtQueryVirtualMemory64
+NtLockVirtualMemory               // Lock pages in physical memory
+NtUnlockVirtualMemory
+NtGetWriteWatch                   // Get write-watch information
+NtResetWriteWatch
+NtCreatePagingFile                // Create system paging file
+NtExtendPagingFile                // Extend existing paging file
+NtQueryWorkingSet                 // Query process working set
+NtQueryWorkingSetEx               // Extended working set query
+NtSetWorkingSet                   // Set working set limits
+NtSetInformationWorkingSet        // Configure working set behavior
+NtAllocateVirtualMemoryNode       // Allocate on specific NUMA node
+NtFreeVirtualMemoryNode
+NtCreateSectionEx                 // Create section with extended parameters
+NtExtendSection                   // Extend existing section
+NtMapViewOfSectionEx              // Map section with extended flags
+NtUnmapViewOfSectionEx
+NtAreMappedFilesTheSame           // Compare mapped file identity
+NtGetNextProcess                  // Enumerate processes in memory order
+NtGetNextThread                   // Enumerate threads in memory order
+NtGetCurrentProcessorNumberEx     // Get current processor with group
+NtGetCurrentProcessorNumber       // Get current processor (legacy)
+NtSetSystemEnvironmentValueEx     // Set system environment variable in memory
+NtQuerySystemEnvironmentValueEx   // Query system environment variable
+NtEnumerateSystemEnvironmentValuesEx
+NtCreatePrivateNamespace          // Create private namespace
+NtOpenPrivateNamespace            // Open existing private namespace
+NtDeletePrivateNamespace          // Delete private namespace
+NtCreateNamespace                 // General namespace creation
+NtDeleteNamespace
+NtAddAtomEx                       // Extended atom addition
+NtDeleteAtomEx
+NtFindAtomEx
+NtQueryAtomEx
+NtLockFile                        // Lock file region in memory
+NtUnlockFile
+NtLockVirtualMemoryEx             // Extended memory locking
+NtUnlockVirtualMemoryEx
+NtCreateMemoryResourceNotification
+NtQueryMemoryResourceNotification
+NtSetMemoryResourceNotification
+NtGetDevicePowerState
+NtSetDevicePowerState
+NtAllocateLocallyUniqueId
+NtAllocateReserveObjectEx
+NtCreateDebugObjectEx
+NtCreateDirectoryObjectEx
+NtCreateEventEx
+NtCreateEventPair
+NtCreateFileEx
+NtCreateIoCompletionEx
+NtCreateKeyedEvent
+NtCreateMailslotEx
+NtCreateMutantEx
+NtCreateNamedPipeEx
+NtCreatePortEx
+NtCreateProcessEx
+NtCreateProfileEx
+NtCreateSectionEx
+NtCreateSemaphoreEx
+NtCreateSymbolicLinkObjectEx
+NtCreateThreadEx
+NtCreateTimerEx
+NtCreateTokenEx
+NtCreateUserProcessEx
+NtCreateWaitCompletionPacket
+NtCreateWnfStateName
+NtDeleteWnfStateName
+NtUpdateWnfStateData
+NtQueryWnfStateData
+NtSubscribeWnfStateChange
+NtUnsubscribeWnfStateChange
+NtEnumerateWnfStateNames
+NtGetWriteWatchEx
+NtResetWriteWatchEx
+NtSetInformationVirtualMemory
+NtQueryInformationVirtualMemory
+NtAllocateVirtualMemory64Ex
+NtFreeVirtualMemory64Ex
+NtProtectVirtualMemory64Ex
+NtQueryVirtualMemory64Ex
+NtMapViewOfSection64
+NtUnmapViewOfSection64
+NtFlushVirtualMemory64
+NtFlushInstructionCache64
+NtGetContextThread64
+NtSetContextThread64
+NtSuspendThread64
+NtResumeThread64
+NtGetCurrentProcessorNumber64
+NtGetNextProcess64
+NtGetNextThread64
+NtQuerySystemInformation64
+NtSetSystemInformation64
+NtQueryPerformanceCounter64
+NtQueryTimerResolution64
+NtSetTimerResolution64
+NtDelayExecution64
+NtYieldExecution64
+NtTestAlert64
+NtCallbackReturn64
+NtContinue64
+NtRaiseException64
+NtRaiseHardError64
+NtTerminateProcess64
+NtTerminateThread64
+NtCreateThread64
+NtCreateProcess64
+NtOpenProcess64
+NtOpenThread64
+NtDuplicateObject64
+NtQueryObject64
+NtSetInformationObject64
+NtClose64
+NtWaitForSingleObject64
+NtWaitForMultipleObjects64
+NtSignalAndWaitForSingleObject64
+NtAlertThread64
+NtAlertResumeThread64
+NtReplyWaitReceivePort64
+NtReplyWaitReplyPort64
+NtReplyPort64
+NtReplyWaitReceivePortEx64
+NtImpersonateClientOfPort64
+NtCreatePort64
+NtConnectPort64
+NtListenPort64
+NtAcceptConnectPort64
+NtCompleteConnectPort64
+NtRequestPort64
+NtRequestWaitReplyPort64
+NtWriteRequestData64
+NtReadRequestData64
+NtCreateChannel64
+NtListenChannel64
+NtOpenChannel64
+NtSendWaitReplyChannel64
+NtReplyWaitSendChannel64
+NtImpersonateClientOfChannel64
+NtCreateTransactionManager64
+NtOpenTransactionManager64
+NtRenameTransactionManager64
+NtRollforwardTransactionManager64
+NtRecoverTransactionManager64
+NtPrePrepareComplete64
+NtPrepareComplete64
+NtCommitComplete64
+NtRollbackComplete64
+NtCreateResourceManager64
+NtOpenResourceManager64
+NtRecoverResourceManager64
+NtGetNotificationResourceManager64
+NtSetNotificationResourceManager64
+NtSinglePhaseReject64
+NtCreateEnlistment64
+NtOpenEnlistment64
+NtRecoverEnlistment64
+NtCommitEnlistment64
+NtRollbackEnlistment64
+NtPrePrepareEnlistment64
+NtPrepareEnlistment64
+NtReadOnlyEnlistment64
+NtCreateTransaction64
+NtOpenTransaction64
+NtCommitTransaction64
+NtRollbackTransaction64
+NtPrePrepareTransaction64
+NtPrepareTransaction64
+NtReadOnlyTransaction64
+NtPropagationComplete64
+NtPropagationFailed64
+NtCreateRegistryTransaction64
+NtOpenRegistryTransaction64
+NtCommitRegistryTransaction64
+NtRollbackRegistryTransaction64
+NtSaveMergedKeys64
+NtSaveMergedKeysEx64
+NtLoadKeyEx64
+NtUnloadKeyEx64
+NtNotifyChangeKey64
+NtNotifyChangeMultipleKeys64
+NtQueryLicenseValue64
+NtSetLicenseValue64
+NtEnumerateLicenseValues64
+NtCreatePartition64
+NtOpenPartition64
+NtManagePartition64
+NtAssignPartition64
+NtQueryInformationPartition64
+NtSetInformationPartition64
