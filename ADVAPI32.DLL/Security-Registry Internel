@@ -1,0 +1,144 @@
+RegCreateKeyExInternalW           // Internal key creation
+RegOpenKeyExInternalW             // Internal key opening
+RegDeleteKeyExInternalW           // Internal key deletion
+RegRenameKeyExInternalW           // Internal key rename
+RegReplaceKeyExInternalW          // Internal key replace
+RegSaveKeyExInternalW             // Internal key save
+RegRestoreKeyExInternalW          // Internal key restore
+RegLoadKeyExInternalW             // Internal key load
+RegUnloadKeyExInternalW           // Internal key unload
+RegQueryKeyExInternalW            // Internal key query
+RegSetKeyExInternalW              // Internal key set
+RegEnumerateKeyExInternalW        // Internal key enumeration
+RegEnumerateValueKeyExInternalW   // Internal value enumeration
+RegQueryValueKeyExInternalW       // Internal value query
+RegSetValueKeyExInternalW         // Internal value set
+RegDeleteValueKeyExInternalW      // Internal value deletion
+RegQueryMultipleValueKeyExInternalW // Internal multiple value query
+RegSetMultipleValueKeyExInternalW // Internal multiple value set
+RegCreateKeyTransactedInternalW   // Internal transacted key creation
+RegOpenKeyTransactedInternalW     // Internal transacted key opening
+RegDeleteKeyTransactedInternalW   // Internal transacted key deletion
+RegRenameKeyTransactedInternalW   // Internal transacted key rename
+RegReplaceKeyTransactedInternalW  // Internal transacted key replace
+RegSaveKeyTransactedInternalW     // Internal transacted key save
+RegRestoreKeyTransactedInternalW  // Internal transacted key restore
+RegLoadKeyTransactedInternalW     // Internal transacted key load
+RegUnloadKeyTransactedInternalW   // Internal transacted key unload
+RegQueryKeyTransactedInternalW    // Internal transacted key query
+RegSetKeyTransactedInternalW      // Internal transacted key set
+RegEnumerateKeyTransactedInternalW // Internal transacted key enumeration
+RegEnumerateValueKeyTransactedInternalW // Internal transacted value enumeration
+RegQueryValueKeyTransactedInternalW // Internal transacted value query
+RegSetValueKeyTransactedInternalW // Internal transacted value set
+RegDeleteValueKeyTransactedInternalW // Internal transacted value deletion
+RegQueryMultipleValueKeyTransactedInternalW // Internal transacted multiple value query
+RegSetMultipleValueKeyTransactedInternalW // Internal transacted multiple value set
+RegCreateRegistryTransactionInternalW // Internal registry transaction creation
+RegOpenRegistryTransactionInternalW // Internal registry transaction opening
+RegCommitRegistryTransactionInternalW // Internal registry transaction commit
+RegRollbackRegistryTransactionInternalW // Internal registry transaction rollback
+RegSaveRegistryTransactionInternalW // Internal registry transaction save
+RegRestoreRegistryTransactionInternalW // Internal registry transaction restore
+RegQueryRegistryTransactionInternalW // Internal registry transaction query
+RegSetRegistryTransactionInternalW // Internal registry transaction set
+RegCreateKeyedEventInternal       // Internal keyed event creation
+RegOpenKeyedEventInternal         // Internal keyed event opening
+RegReleaseKeyedEventInternal      // Internal keyed event release
+RegWaitForKeyedEventInternal      // Internal keyed event wait
+RegCreateRegistryCallbackInternal // Internal registry callback creation
+RegOpenRegistryCallbackInternal   // Internal registry callback opening
+RegQueryRegistryCallbackInternal  // Internal registry callback query
+RegSetRegistryCallbackInternal    // Internal registry callback set
+RegCreateRegistryFilterInternal   // Internal registry filter creation
+RegOpenRegistryFilterInternal     // Internal registry filter opening
+RegQueryRegistryFilterInternal    // Internal registry filter query
+RegSetRegistryFilterInternal      // Internal registry filter set
+RegCreateRegistrySessionInternal  // Internal registry session creation
+RegOpenRegistrySessionInternal    // Internal registry session opening
+RegQueryRegistrySessionInternal   // Internal registry session query
+RegSetRegistrySessionInternal     // Internal registry session set
+RegCreateRegistryNamespaceInternal // Internal registry namespace creation
+RegOpenRegistryNamespaceInternal  // Internal registry namespace opening
+RegQueryRegistryNamespaceInternal // Internal registry namespace query
+RegSetRegistryNamespaceInternal   // Internal registry namespace set
+RegCreateRegistryPortInternal     // Internal registry port creation
+RegOpenRegistryPortInternal       // Internal registry port opening
+RegQueryRegistryPortInternal      // Internal registry port query
+RegSetRegistryPortInternal        // Internal registry port set
+RegCreateSecurityDescriptorInternal // Internal security descriptor creation
+RegOpenSecurityDescriptorInternal // Internal security descriptor opening
+RegQuerySecurityDescriptorInternal // Internal security descriptor query
+RegSetSecurityDescriptorInternal  // Internal security descriptor set
+RegCreateAclInternal              // Internal ACL creation
+RegOpenAclInternal                // Internal ACL opening
+RegQueryAclInternal               // Internal ACL query
+RegSetAclInternal                 // Internal ACL set
+RegCreateSidInternal              // Internal SID creation
+RegOpenSidInternal                // Internal SID opening
+RegQuerySidInternal               // Internal SID query
+RegSetSidInternal                 // Internal SID set
+RegCreateMandatoryPolicyInternal  // Internal mandatory policy creation
+RegOpenMandatoryPolicyInternal    // Internal mandatory policy opening
+RegQueryMandatoryPolicyInternal   // Internal mandatory policy query
+RegSetMandatoryPolicyInternal     // Internal mandatory policy set
+RegCreateIntegrityPolicyInternal  // Internal integrity policy creation
+RegOpenIntegrityPolicyInternal    // Internal integrity policy opening
+RegQueryIntegrityPolicyInternal   // Internal integrity policy query
+RegSetIntegrityPolicyInternal     // Internal integrity policy set
+RegCreateTrustLevelInternal       // Internal trust level creation
+RegOpenTrustLevelInternal         // Internal trust level opening
+RegQueryTrustLevelInternal        // Internal trust level query
+RegSetTrustLevelInternal          // Internal trust level set
+RegCreateAuditPolicyInternal      // Internal audit policy creation
+RegOpenAuditPolicyInternal        // Internal audit policy opening
+RegQueryAuditPolicyInternal       // Internal audit policy query
+RegSetAuditPolicyInternal         // Internal audit policy set
+RegCreateAuditEventInternal       // Internal audit event creation
+RegOpenAuditEventInternal         // Internal audit event opening
+RegQueryAuditEventInternal        // Internal audit event query
+RegSetAuditEventInternal          // Internal audit event set
+RegCreateAuditLogInternal         // Internal audit log creation
+RegOpenAuditLogInternal           // Internal audit log opening
+RegQueryAuditLogInternal          // Internal audit log query
+RegSetAuditLogInternal            // Internal audit log set
+RegCreateAuditUserInternal        // Internal audit user creation
+RegOpenAuditUserInternal          // Internal audit user opening
+RegQueryAuditUserInternal         // Internal audit user query
+RegSetAuditUserInternal           // Internal audit user set
+RegCreateAuditComputerInternal    // Internal audit computer creation
+RegOpenAuditComputerInternal      // Internal audit computer opening
+RegQueryAuditComputerInternal     // Internal audit computer query
+RegSetAuditComputerInternal       // Internal audit computer set
+RegCreateAuditObjectInternal      // Internal audit object creation
+RegOpenAuditObjectInternal        // Internal audit object opening
+RegQueryAuditObjectInternal       // Internal audit object query
+RegSetAuditObjectInternal         // Internal audit object set
+RegCreateAuditSubjectInternal     // Internal audit subject creation
+RegOpenAuditSubjectInternal       // Internal audit subject opening
+RegQueryAuditSubjectInternal      // Internal audit subject query
+RegSetAuditSubjectInternal        // Internal audit subject set
+RegCreateAuditTargetInternal      // Internal audit target creation
+RegOpenAuditTargetInternal        // Internal audit target opening
+RegQueryAuditTargetInternal       // Internal audit target query
+RegSetAuditTargetInternal         // Internal audit target set
+RegCreateAuditTrailInternal       // Internal audit trail creation
+RegOpenAuditTrailInternal         // Internal audit trail opening
+RegQueryAuditTrailInternal        // Internal audit trail query
+RegSetAuditTrailInternal          // Internal audit trail set
+RegCreateAuditCategoryInternal    // Internal audit category creation
+RegOpenAuditCategoryInternal      // Internal audit category opening
+RegQueryAuditCategoryInternal     // Internal audit category query
+RegSetAuditCategoryInternal       // Internal audit category set
+RegCreateAuditSubcategoryInternal // Internal audit subcategory creation
+RegOpenAuditSubcategoryInternal   // Internal audit subcategory opening
+RegQueryAuditSubcategoryInternal  // Internal audit subcategory query
+RegSetAuditSubcategoryInternal    // Internal audit subcategory set
+RegCreateAuditPolicyRuleInternal  // Internal audit policy rule creation
+RegOpenAuditPolicyRuleInternal    // Internal audit policy rule opening
+RegQueryAuditPolicyRuleInternal   // Internal audit policy rule query
+RegSetAuditPolicyRuleInternal     // Internal audit policy rule set
+RegCreateAuditRuleInternal        // Internal audit rule creation
+RegOpenAuditRuleInternal          // Internal audit rule opening
+RegQueryAuditRuleInternal         // Internal audit rule query
+RegSetAuditRuleInternal           // Internal audit rule set
