@@ -1,0 +1,91 @@
+BasepVirtualAllocEx               // Extended VirtualAlloc
+BasepVirtualFreeEx                // Extended VirtualFree
+BasepVirtualProtectEx             // Extended VirtualProtect
+BasepVirtualQueryEx               // Extended VirtualQuery
+BasepVirtualLock                  // Virtual lock
+BasepVirtualUnlock                // Virtual unlock
+BasepVirtualAllocExNuma           // NUMA-aware VirtualAlloc
+BasepVirtualFreeExNuma            // NUMA-aware VirtualFree
+BasepVirtualProtectExNuma         // NUMA-aware VirtualProtect
+BasepVirtualQueryExNuma           // NUMA-aware VirtualQuery
+BasepCreateFileMappingEx          // Extended CreateFileMapping
+BasepOpenFileMappingEx            // Extended OpenFileMapping
+BasepMapViewOfFileEx              // Extended MapViewOfFile
+BasepUnmapViewOfFileEx            // Extended UnmapViewOfFile
+BasepFlushViewOfFileEx            // Extended FlushViewOfFile
+BasepAllocateUserPhysicalPages    // Allocate user physical pages
+BasepFreeUserPhysicalPages        // Free user physical pages
+BasepMapUserPhysicalPages         // Map user physical pages
+BasepMapUserPhysicalPagesScatter  // Scatter map user physical pages
+BasepAllocateUserPhysicalPagesEx  // Extended physical pages allocation
+BasepFreeUserPhysicalPagesEx      // Extended physical pages free
+BasepMapUserPhysicalPagesEx       // Extended physical pages map
+BasepMapUserPhysicalPagesScatterEx // Extended scatter map
+BasepCreateMemoryResourceNotification // Memory resource notification
+BasepQueryMemoryResourceNotification // Query memory resource
+BasepSetMemoryResourceNotification    // Set memory resource
+BasepGetWriteWatch                // Get write watch
+BasepResetWriteWatch              // Reset write watch
+BasepGetWriteWatchEx              // Extended GetWriteWatch
+BasepResetWriteWatchEx            // Extended ResetWriteWatch
+BasepGetProcessWorkingSetSizeEx   // Extended GetProcessWorkingSetSize
+BasepSetProcessWorkingSetSizeEx   // Extended SetProcessWorkingSetSize
+BasepGetProcessHandleCountEx      // Extended GetProcessHandleCount
+BasepGetProcessIdEx               // Extended GetProcessId
+BasepGetThreadIdEx                // Extended GetThreadId
+BasepGetCurrentProcessIdEx        // Extended GetCurrentProcessId
+BasepGetCurrentThreadIdEx         // Extended GetCurrentThreadId
+BasepGetProcessTimesEx            // Extended GetProcessTimes
+BasepGetThreadTimesEx             // Extended GetThreadTimes
+BasepGetProcessIoCountersEx       // Extended GetProcessIoCounters
+BasepGetThreadIoCountersEx        // Extended GetThreadIoCounters
+BasepGetProcessAffinityMaskEx     // Extended GetProcessAffinityMask
+BasepSetProcessAffinityMaskEx     // Extended SetProcessAffinityMask
+BasepGetThreadAffinityMaskEx      // Extended GetThreadAffinityMask
+BasepSetThreadAffinityMaskEx      // Extended SetThreadAffinityMask
+BasepGetProcessPriorityBoostEx    // Extended GetProcessPriorityBoost
+BasepSetProcessPriorityBoostEx    // Extended SetProcessPriorityBoost
+BasepGetThreadPriorityBoostEx     // Extended GetThreadPriorityBoost
+BasepSetThreadPriorityBoostEx     // Extended SetThreadPriorityBoost
+BasepCreatePrivateNamespace       // Create private namespace
+BasepOpenPrivateNamespace         // Open private namespace
+BasepDeletePrivateNamespace       // Delete private namespace
+BasepCreateNamespace              // Create namespace
+BasepDeleteNamespace              // Delete namespace
+BasepAddAtomEx                    // Extended AddAtom
+BasepDeleteAtomEx                 // Extended DeleteAtom
+BasepFindAtomEx                   // Extended FindAtom
+BasepQueryAtomEx                  // Extended QueryAtom
+BasepGetDevicePowerState          // Get device power state
+BasepSetDevicePowerState          // Set device power state
+BasepAllocateLocallyUniqueId      // Allocate locally unique ID
+BasepAllocateReserveObject        // Allocate reserve object
+BasepAllocateReserveObjectEx      // Extended reserve object
+BasepCreateDebugObjectEx          // Extended debug object
+BasepCreateDirectoryObjectEx      // Extended directory object
+BasepCreateEventEx                // Extended event
+BasepCreateEventPair              // Create event pair
+BasepCreateFileEx                 // Extended file creation
+BasepCreateIoCompletionEx         // Extended I/O completion
+BasepCreateKeyedEvent             // Create keyed event
+BasepCreateMailslotEx             // Extended mailslot
+BasepCreateMutantEx               // Extended mutant
+BasepCreateNamedPipeEx            // Extended named pipe
+BasepCreatePortEx                 // Extended port
+BasepCreateProcessEx              // Extended process creation
+BasepCreateProfileEx              // Extended profile
+BasepCreateSectionEx              // Extended section
+BasepCreateSemaphoreEx            // Extended semaphore
+BasepCreateSymbolicLinkObjectEx   // Extended symbolic link
+BasepCreateThreadEx               // Extended thread creation
+BasepCreateTimerEx                // Extended timer
+BasepCreateTokenEx                // Extended token
+BasepCreateUserProcessEx          // Extended user process
+BasepCreateWaitCompletionPacket   // Create wait completion packet
+BasepCreateWnfStateName           // Create WNF state name
+BasepDeleteWnfStateName           // Delete WNF state name
+BasepUpdateWnfStateData           // Update WNF state data
+BasepQueryWnfStateData            // Query WNF state data
+BasepSubscribeWnfStateChange      // Subscribe to WNF state change
+BasepUnsubscribeWnfStateChange    // Unsubscribe from WNF state change
+BasepEnumerateWnfStateNames       // Enumerate WNF state names
