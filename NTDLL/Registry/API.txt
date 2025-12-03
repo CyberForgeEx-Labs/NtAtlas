@@ -1,0 +1,72 @@
+NtCreateKeyEx                     // Extended key creation
+NtOpenKeyEx                       // Extended key opening
+NtDeleteKey                       // Delete registry key
+NtRenameKey                       // Rename registry key
+NtReplaceKey                      // Replace registry key
+NtSaveKey                         // Save registry key to file
+NtRestoreKey                      // Restore registry key from file
+NtLoadKey                         // Load registry hive
+NtUnloadKey                       // Unload registry hive
+NtLoadKeyEx                       // Extended hive loading
+NtUnloadKeyEx                     // Extended hive unloading
+NtSaveMergedKeys                  // Save merged keys
+NtSaveMergedKeysEx                // Extended merged keys save
+NtQueryKey                        // Query key information
+NtSetKey                          // Set key information
+NtEnumerateKey                    // Enumerate subkeys
+NtEnumerateValueKey               // Enumerate values
+NtQueryValueKey                   // Query value data
+NtSetValueKey                     // Set value data
+NtDeleteValueKey                  // Delete value
+NtQueryMultipleValueKey           // Query multiple values
+NtSetMultipleValueKey             // Set multiple values
+NtCreateRegistryTransaction       // Create registry transaction
+NtOpenRegistryTransaction         // Open registry transaction
+NtCommitRegistryTransaction       // Commit registry transaction
+NtRollbackRegistryTransaction     // Rollback registry transaction
+NtSaveRegistryTransaction         // Save registry transaction
+NtRestoreRegistryTransaction      // Restore registry transaction
+NtQueryRegistryTransaction        // Query registry transaction
+NtSetRegistryTransaction          // Set registry transaction
+NtCreateKeyTransacted             // Create transacted key
+NtOpenKeyTransacted               // Open transacted key
+NtDeleteKeyTransacted             // Delete transacted key
+NtRenameKeyTransacted             // Rename transacted key
+NtReplaceKeyTransacted            // Replace transacted key
+NtSaveKeyTransacted               // Save transacted key
+NtRestoreKeyTransacted            // Restore transacted key
+NtLoadKeyTransacted               // Load hive transacted
+NtUnloadKeyTransacted             // Unload hive transacted
+NtQueryKeyTransacted              // Query transacted key
+NtSetKeyTransacted                // Set transacted key
+NtEnumerateKeyTransacted          // Enumerate transacted key
+NtEnumerateValueKeyTransacted     // Enumerate transacted values
+NtQueryValueKeyTransacted         // Query transacted value
+NtSetValueKeyTransacted           // Set transacted value
+NtDeleteValueKeyTransacted        // Delete transacted value
+NtQueryMultipleValueKeyTransacted // Query multiple transacted values
+NtSetMultipleValueKeyTransacted   // Set multiple transacted values
+NtCreateKeyedEvent                // Create keyed event
+NtOpenKeyedEvent                  // Open keyed event
+NtReleaseKeyedEvent               // Release keyed event
+NtWaitForKeyedEvent               // Wait for keyed event
+NtCreateRegistryCallback          // Create registry callback
+NtOpenRegistryCallback            // Open registry callback
+NtQueryRegistryCallback           // Query registry callback
+NtSetRegistryCallback             // Set registry callback
+NtCreateRegistryFilter            // Create registry filter
+NtOpenRegistryFilter              // Open registry filter
+NtQueryRegistryFilter             // Query registry filter
+NtSetRegistryFilter               // Set registry filter
+NtCreateRegistrySession           // Create registry session
+NtOpenRegistrySession             // Open registry session
+NtQueryRegistrySession            // Query registry session
+NtSetRegistrySession              // Set registry session
+NtCreateRegistryNamespace         // Create registry namespace
+NtOpenRegistryNamespace           // Open registry namespace
+NtQueryRegistryNamespace          // Query registry namespace
+NtSetRegistryNamespace            // Set registry namespace
+NtCreateRegistryPort              // Create registry port
+NtOpenRegistryPort                // Open registry port
+NtQueryRegistryPort               // Query registry port
+NtSetRegistryPort                 // Set registry port
