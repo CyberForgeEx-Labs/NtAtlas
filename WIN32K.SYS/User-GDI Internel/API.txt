@@ -1,0 +1,142 @@
+NtUserCallOneParam                // One parameter user call
+NtUserCallTwoParam                // Two parameter user call
+NtUserCallThreeParam              // Three parameter user call
+NtUserCallFourParam               // Four parameter user call
+NtUserCallFiveParam               // Five parameter user call
+NtUserCallSixParam                // Six parameter user call
+NtUserCallSevenParam              // Seven parameter user call
+NtUserCallHwnd                    // Window handle call
+NtUserCallHwndOpt                 // Optional window handle call
+NtUserCallHwndLock                // Locked window handle call
+NtUserCallHwndParam               // Window handle with parameter call
+NtUserCallHwndParamLock           // Locked window handle with parameter
+NtUserCallNoParam                 // No parameter user call
+NtUserCallOriginal                // Original user call
+NtUserCallHwndSpy                 // Spy window handle call
+NtUserCallHwndSpyLock             // Locked spy window handle call
+NtUserCallHwndSpyParam            // Spy window handle with parameter
+NtUserCallHwndSpyParamLock        // Locked spy window handle with parameter
+NtUserCallHwndValidate            // Validate window handle call
+NtUserCallHwndValidateLock        // Locked validate window handle
+NtUserCallHwndValidateParam       // Validate window handle with parameter
+NtUserCallHwndValidateParamLock   // Locked validate window handle with parameter
+NtUserCallNtWin32                 // NT Win32 call
+NtUserCallNtWin32Lock             // Locked NT Win32 call
+NtUserCallNtWin32Param            // NT Win32 call with parameter
+NtUserCallNtWin32ParamLock        // Locked NT Win32 call with parameter
+NtUserCallWin32                   // Win32 call
+NtUserCallWin32Lock               // Locked Win32 call
+NtUserCallWin32Param              // Win32 call with parameter
+NtUserCallWin32ParamLock          // Locked Win32 call with parameter
+NtUserCallHwndPwnd                // Window handle to PWND call
+NtUserCallHwndPwndLock            // Locked window handle to PWND
+NtUserCallHwndPwndParam           // Window handle to PWND with parameter
+NtUserCallHwndPwndParamLock       // Locked window handle to PWND with parameter
+NtUserCallPwnd                    // PWND call
+NtUserCallPwndLock                // Locked PWND call
+NtUserCallPwndParam               // PWND call with parameter
+NtUserCallPwndParamLock           // Locked PWND call with parameter
+NtUserCallDesktop                 // Desktop call
+NtUserCallDesktopLock             // Locked desktop call
+NtUserCallDesktopParam            // Desktop call with parameter
+NtUserCallDesktopParamLock        // Locked desktop call with parameter
+NtUserCallWindowStation           // Window station call
+NtUserCallWindowStationLock       // Locked window station call
+NtUserCallWindowStationParam      // Window station call with parameter
+NtUserCallWindowStationParamLock  // Locked window station call with parameter
+NtUserCallMenu                    // Menu call
+NtUserCallMenuLock                // Locked menu call
+NtUserCallMenuParam               // Menu call with parameter
+NtUserCallMenuParamLock           // Locked menu call with parameter
+NtUserCallCursor                  // Cursor call
+NtUserCallCursorLock              // Locked cursor call
+NtUserCallCursorParam             // Cursor call with parameter
+NtUserCallCursorParamLock         // Locked cursor call with parameter
+NtUserCallIcon                    // Icon call
+NtUserCallIconLock                // Locked icon call
+NtUserCallIconParam               // Icon call with parameter
+NtUserCallIconParamLock           // Locked icon call with parameter
+NtUserCallAccel                   // Accelerator call
+NtUserCallAccelLock               // Locked accelerator call
+NtUserCallAccelParam              // Accelerator call with parameter
+NtUserCallAccelParamLock          // Locked accelerator call with parameter
+NtUserCallDde                     // DDE call
+NtUserCallDdeLock                 // Locked DDE call
+NtUserCallDdeParam                // DDE call with parameter
+NtUserCallDdeParamLock            // Locked DDE call with parameter
+NtUserCallHook                    // Hook call
+NtUserCallHookLock                // Locked hook call
+NtUserCallHookParam               // Hook call with parameter
+NtUserCallHookParamLock           // Locked hook call with parameter
+NtUserCallInput                   // Input call
+NtUserCallInputLock               // Locked input call
+NtUserCallInputParam              // Input call with parameter
+NtUserCallInputParamLock          // Locked input call with parameter
+NtUserCallKeyboard                // Keyboard call
+NtUserCallKeyboardLock            // Locked keyboard call
+NtUserCallKeyboardParam           // Keyboard call with parameter
+NtUserCallKeyboardParamLock       // Locked keyboard call with parameter
+NtUserCallMouse                   // Mouse call
+NtUserCallMouseLock               // Locked mouse call
+NtUserCallMouseParam              // Mouse call with parameter
+NtUserCallMouseParamLock          // Locked mouse call with parameter
+NtUserCallTimer                   // Timer call
+NtUserCallTimerLock               // Locked timer call
+NtUserCallTimerParam              // Timer call with parameter
+NtUserCallTimerParamLock          // Locked timer call with parameter
+NtUserCallPaint                   // Paint call
+NtUserCallPaintLock               // Locked paint call
+NtUserCallPaintParam              // Paint call with parameter
+NtUserCallPaintParamLock          // Locked paint call with parameter
+NtUserCallClipboard               // Clipboard call
+NtUserCallClipboardLock           // Locked clipboard call
+NtUserCallClipboardParam          // Clipboard call with parameter
+NtUserCallClipboardParamLock      // Locked clipboard call with parameter
+NtUserCallDisplay                 // Display call
+NtUserCallDisplayLock             // Locked display call
+NtUserCallDisplayParam            // Display call with parameter
+NtUserCallDisplayParamLock        // Locked display call with parameter
+NtUserCallMonitor                 // Monitor call
+NtUserCallMonitorLock             // Locked monitor call
+NtUserCallMonitorParam            // Monitor call with parameter
+NtUserCallMonitorParamLock        // Locked monitor call with parameter
+NtUserCallDesktopComposition      // Desktop composition call
+NtUserCallDesktopCompositionLock  // Locked desktop composition
+NtUserCallDesktopCompositionParam // Desktop composition with parameter
+NtUserCallDesktopCompositionParamLock // Locked desktop composition with parameter
+NtUserCallDwm                     // DWM call
+NtUserCallDwmLock                 // Locked DWM call
+NtUserCallDwmParam                // DWM call with parameter
+NtUserCallDwmParamLock            // Locked DWM call with parameter
+NtUserCallTheme                   // Theme call
+NtUserCallThemeLock               // Locked theme call
+NtUserCallThemeParam              // Theme call with parameter
+NtUserCallThemeParamLock          // Locked theme call with parameter
+NtUserCallUxTheme                 // UX theme call
+NtUserCallUxThemeLock             // Locked UX theme call
+NtUserCallUxThemeParam            // UX theme call with parameter
+NtUserCallUxThemeParamLock        // Locked UX theme call with parameter
+NtUserCallAnimation               // Animation call
+NtUserCallAnimationLock           // Locked animation call
+NtUserCallAnimationParam          // Animation call with parameter
+NtUserCallAnimationParamLock      // Locked animation call with parameter
+NtUserCallGesture                 // Gesture call
+NtUserCallGestureLock             // Locked gesture call
+NtUserCallGestureParam            // Gesture call with parameter
+NtUserCallGestureParamLock        // Locked gesture call with parameter
+NtUserCallTouch                   // Touch call
+NtUserCallTouchLock               // Locked touch call
+NtUserCallTouchParam              // Touch call with parameter
+NtUserCallTouchParamLock          // Locked touch call with parameter
+NtUserCallPen                     // Pen call
+NtUserCallPenLock                 // Locked pen call
+NtUserCallPenParam                // Pen call with parameter
+NtUserCallPenParamLock            // Locked pen call with parameter
+NtUserCallInk                     // Ink call
+NtUserCallInkLock                 // Locked ink call
+NtUserCallInkParam                // Ink call with parameter
+NtUserCallInkParamLock            // Locked ink call with parameter
+NtUserCallHandwriting             // Handwriting call
+NtUserCallHandwritingLock         // Locked handwriting call
+NtUserCallHandwritingParam        // Handwriting call with parameter
+NtUserCallHandwritingParamLock    // Locked handwriting call with parameter
