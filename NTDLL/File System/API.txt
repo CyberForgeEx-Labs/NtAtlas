@@ -1,0 +1,96 @@
+NtCreateFileEx                    // Extended file creation
+NtOpenFileEx                      // Extended file opening
+NtDeleteFile                      // Delete file
+NtRenameFile                      // Rename file
+NtReplaceFile                     // Replace file
+NtLockFile                        // Lock file region
+NtUnlockFile                      // Unlock file region
+NtQueryDirectoryFileEx            // Extended directory query
+NtQueryDirectoryFile
+NtNotifyChangeDirectoryFile       // Directory change notification
+NtSetInformationFileEx            // Extended file information set
+NtQueryInformationFileEx          // Extended file information query
+NtFsControlFile                   // File system control
+NtDeviceIoControlFile             // Device I/O control
+NtReadFileScatter                 // Scatter read from file
+NtWriteFileGather                 // Gather write to file
+NtReadFileEx                      // Extended file read
+NtWriteFileEx                     // Extended file write
+NtCancelIoFile                    // Cancel I/O on file
+NtCancelIoFileEx                  // Extended I/O cancellation
+NtCreateMailslotFile              // Create mailslot file
+NtQueryEaFile                     // Query extended attributes
+NtSetEaFile                       // Set extended attributes
+NtQueryQuotaInformationFile       // Query quota information
+NtSetQuotaInformationFile         // Set quota information
+NtQueryVolumeInformationFile      // Query volume information
+NtSetVolumeInformationFile        // Set volume information
+NtQuerySecurityFile               // Query file security
+NtSetSecurityFile                 // Set file security
+NtQueryFullAttributesFile         // Query full file attributes
+NtCreateNamedPipeFile             // Create named pipe file
+NtCreatePagingFile                // Create paging file
+NtExtendPagingFile                // Extend paging file
+NtQueryPagingFileInformation      // Query paging file info
+NtSetPagingFileInformation        // Set paging file info
+NtCreateSymbolicLinkObject        // Create symbolic link
+NtOpenSymbolicLinkObject          // Open symbolic link
+NtQuerySymbolicLinkObject         // Query symbolic link target
+NtCreateMountPoint                // Create mount point
+NtDeleteMountPoint                // Delete mount point
+NtQueryMountPoint                 // Query mount point
+NtSetMountPoint                   // Set mount point
+NtCreateVolumeMountPoint          // Create volume mount point
+NtDeleteVolumeMountPoint          // Delete volume mount point
+NtQueryVolumeMountPoint           // Query volume mount point
+NtSetVolumeMountPoint             // Set volume mount point
+NtCreateReparsePoint              // Create reparse point
+NtDeleteReparsePoint              // Delete reparse point
+NtQueryReparsePoint               // Query reparse point
+NtSetReparsePoint                 // Set reparse point
+NtCreateFileSystemControlFile     // Create file system control file
+NtOpenFileSystemControlFile       // Open file system control file
+NtQueryFileSystemControlFile      // Query file system control info
+NtSetFileSystemControlFile        // Set file system control info
+NtCreateTemporaryFile             // Create temporary file
+NtOpenTemporaryFile               // Open temporary file
+NtQueryTemporaryFile              // Query temporary file info
+NtSetTemporaryFile                // Set temporary file info
+NtCreateTransactionalFile         // Create transactional file
+NtOpenTransactionalFile           // Open transactional file
+NtCommitTransactionalFile         // Commit transactional file
+NtRollbackTransactionalFile       // Rollback transactional file
+NtSaveTransactionalFile           // Save transactional file
+NtRestoreTransactionalFile        // Restore transactional file
+NtCreateIoRing                    // Create I/O ring
+NtOpenIoRing                      // Open I/O ring
+NtSubmitIoRing                    // Submit I/O to ring
+NtCancelIoRing                    // Cancel I/O ring
+NtQueryIoRing                     // Query I/O ring info
+NtSetIoRing                       // Set I/O ring info
+NtCreateFileHandle                // Create file handle
+NtOpenFileHandle                  // Open file handle
+NtDuplicateFileHandle             // Duplicate file handle
+NtQueryFileHandle                 // Query file handle info
+NtSetFileHandle                   // Set file handle info
+NtCreateFileMappingEx             // Extended file mapping
+NtOpenFileMappingEx               // Extended file mapping open
+NtQueryFileMappingEx              // Query file mapping info
+NtSetFileMappingEx                // Set file mapping info
+NtCreateSectionEx                 // Extended section creation
+NtOpenSectionEx                   // Extended section opening
+NtQuerySectionEx                  // Query section info
+NtSetSectionEx                    // Set section info
+NtExtendSection                   // Extend section size
+NtCreateDirectoryObjectEx         // Extended directory object
+NtOpenDirectoryObjectEx           // Extended directory object open
+NtQueryDirectoryObjectEx          // Query directory object
+NtSetDirectoryObjectEx            // Set directory object
+NtCreateSymbolicLinkObjectEx      // Extended symbolic link
+NtOpenSymbolicLinkObjectEx        // Extended symbolic link open
+NtQuerySymbolicLinkObjectEx       // Query symbolic link info
+NtSetSymbolicLinkObjectEx         // Set symbolic link info
+NtCreateMountPointEx              // Extended mount point
+NtOpenMountPointEx                // Extended mount point open
+NtQueryMountPointEx               // Query mount point info
+NtSetMountPointEx                 // Set mount point info
