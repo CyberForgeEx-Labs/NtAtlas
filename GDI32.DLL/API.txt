@@ -1,0 +1,82 @@
+GdiCreateBitmapInternal           // Internal bitmap creation
+GdiCreateBitmapExInternal         // Extended internal bitmap
+GdiCreateCompatibleBitmapInternal // Internal compatible bitmap
+GdiCreateCompatibleBitmapExInternal // Extended internal compatible bitmap
+GdiCreateDIBitmapInternal         // Internal DIB bitmap
+GdiCreateDIBitmapExInternal       // Extended internal DIB bitmap
+GdiCreateDIBSectionInternal       // Internal DIB section
+GdiCreateDIBSectionExInternal     // Extended internal DIB section
+GdiCreateHalftonePaletteInternal  // Internal halftone palette
+GdiCreateHalftonePaletteExInternal // Extended internal halftone palette
+GdiCreatePaletteInternal          // Internal palette creation
+GdiCreatePaletteExInternal        // Extended internal palette
+GdiCreatePatternBrushInternal     // Internal pattern brush
+GdiCreatePatternBrushExInternal   // Extended internal pattern brush
+GdiCreatePenInternal              // Internal pen creation
+GdiCreatePenExInternal            // Extended internal pen
+GdiCreatePenIndirectInternal      // Indirect internal pen
+GdiCreatePenIndirectExInternal    // Extended indirect internal pen
+GdiCreateRectRgnInternal          // Internal rectangular region
+GdiCreateRectRgnExInternal        // Extended internal rectangular region
+GdiCreateRoundRectRgnInternal     // Internal round rectangular region
+GdiCreateRoundRectRgnExInternal   // Extended internal round rectangular region
+GdiCreateEllipticRgnInternal      // Internal elliptic region
+GdiCreateEllipticRgnExInternal    // Extended internal elliptic region
+GdiCreatePolygonRgnInternal       // Internal polygon region
+GdiCreatePolygonRgnExInternal     // Extended internal polygon region
+GdiCreatePolyPolygonRgnInternal   // Internal poly-polygon region
+GdiCreatePolyPolygonRgnExInternal // Extended internal poly-polygon region
+GdiCreateRegionInternal           // Internal region creation
+GdiCreateRegionExInternal         // Extended internal region
+GdiCreateSolidBrushInternal       // Internal solid brush
+GdiCreateSolidBrushExInternal     // Extended internal solid brush
+GdiDeleteObjectInternal           // Internal object deletion
+GdiDeleteObjectExInternal         // Extended internal object deletion
+GdiGetObjectInternal              // Internal object get
+GdiGetObjectExInternal            // Extended internal object get
+GdiGetObjectTypeInternal          // Internal object type get
+GdiGetObjectTypeExInternal        // Extended internal object type get
+GdiSelectObjectInternal           // Internal object selection
+GdiSelectObjectExInternal         // Extended internal object selection
+GdiDeleteDCInternal               // Internal DC deletion
+GdiDeleteDCExInternal             // Extended internal DC deletion
+GdiCreateDCInternal               // Internal DC creation
+GdiCreateDCExInternal             // Extended internal DC creation
+GdiCreateCompatibleDCInternal     // Internal compatible DC
+GdiCreateCompatibleDCExInternal   // Extended internal compatible DC
+GdiCreateICInternal               // Internal IC creation
+GdiCreateICExInternal             // Extended internal IC creation
+GdiDeleteICInternal               // Internal IC deletion
+GdiDeleteICExInternal             // Extended internal IC deletion
+GdiGetDCInternal                  // Internal DC get
+GdiGetDCExInternal                // Extended internal DC get
+GdiReleaseDCInternal              // Internal DC release
+GdiReleaseDCExInternal            // Extended internal DC release
+GdiSaveDCInternal                 // Internal DC save
+GdiSaveDCExInternal               // Extended internal DC save
+GdiRestoreDCInternal              // Internal DC restore
+GdiRestoreDCExInternal            // Extended internal DC restore
+GdiGetDCOrgExInternal             // Internal DC origin get
+GdiGetDCOrgExExInternal           // Extended internal DC origin get
+GdiGetDeviceCapsInternal          // Internal device capabilities
+GdiGetDeviceCapsExInternal        // Extended internal device capabilities
+GdiGetDIBitsInternal              // Internal DIB bits get
+GdiGetDIBitsExInternal            // Extended internal DIB bits get
+GdiSetDIBitsInternal              // Internal DIB bits set
+GdiSetDIBitsExInternal            // Extended internal DIB bits set
+GdiStretchDIBitsInternal          // Internal DIB stretch
+GdiStretchDIBitsExInternal        // Extended internal DIB stretch
+GdiBitBltInternal                 // Internal BitBlt
+GdiBitBltExInternal               // Extended internal BitBlt
+GdiStretchBltInternal             // Internal StretchBlt
+GdiStretchBltExInternal           // Extended internal StretchBlt
+GdiMaskBltInternal                // Internal MaskBlt
+GdiMaskBltExInternal              // Extended internal MaskBlt
+GdiPlgBltInternal                 // Internal PlgBlt
+GdiPlgBltExInternal               // Extended internal PlgBlt
+GdiTransparentBltInternal         // Internal TransparentBlt
+GdiTransparentBltExInternal       // Extended internal TransparentBlt
+GdiAlphaBlendInternal             // Internal AlphaBlend
+GdiAlphaBlendExInternal           // Extended internal AlphaBlend
+GdiGradientFillInternal           // Internal GradientFill
+GdiGradientFillExInternal         // Extended internal GradientFill
