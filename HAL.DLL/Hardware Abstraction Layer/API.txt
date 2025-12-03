@@ -1,0 +1,139 @@
+HalAllocateHardware               // Allocate hardware resources
+HalFreeHardware                   // Free hardware resources
+HalGetInterruptVector             // Get interrupt vector
+HalEnableInterrupt                // Enable interrupt
+HalDisableInterrupt               // Disable interrupt
+HalAcknowledgeInterrupt           // Acknowledge interrupt
+HalGetDmaAdapter                  // Get DMA adapter
+HalPutDmaAdapter                  // Release DMA adapter
+HalReadDmaCounter                 // Read DMA counter
+HalWriteDmaCounter                // Write DMA counter
+HalAllocateCommonBuffer           // Allocate common buffer
+HalFreeCommonBuffer               // Free common buffer
+HalFlushCommonBuffer              // Flush common buffer
+HalGetScatterGatherList           // Get scatter-gather list
+HalPutScatterGatherList           // Release scatter-gather list
+HalGetBusData                     // Get bus data
+HalSetBusData                     // Set bus data
+HalGetBusDataByOffset             // Get bus data by offset
+HalSetBusDataByOffset             // Set bus data by offset
+HalTranslateBusAddress            // Translate bus address
+HalAssignSlotResources            // Assign slot resources
+HalGetSlotData                    // Get slot data
+HalSetSlotData                    // Set slot data
+HalGetSlotPowerData               // Get slot power data
+HalSetSlotPowerData               // Set slot power data
+HalGetSlotWakeData                // Get slot wake data
+HalSetSlotWakeData                // Set slot wake data
+HalGetSlotResetData               // Get slot reset data
+HalSetSlotResetData               // Set slot reset data
+HalGetSlotInterruptData           // Get slot interrupt data
+HalSetSlotInterruptData           // Set slot interrupt data
+HalGetSlotDmaData                 // Get slot DMA data
+HalSetSlotDmaData                 // Set slot DMA data
+HalGetSlotMemoryData              // Get slot memory data
+HalSetSlotMemoryData              // Set slot memory data
+HalGetSlotIoData                  // Get slot I/O data
+HalSetSlotIoData                  // Set slot I/O data
+HalGetSlotConfigData              // Get slot configuration data
+HalSetSlotConfigData              // Set slot configuration data
+HalGetSlotDeviceData              // Get slot device data
+HalSetSlotDeviceData              // Set slot device data
+HalGetSlotDriverData              // Get slot driver data
+HalSetSlotDriverData              // Set slot driver data
+HalGetSlotResourceData            // Get slot resource data
+HalSetSlotResourceData            // Set slot resource data
+HalGetSlotHotPlugData             // Get slot hot-plug data
+HalSetSlotHotPlugData             // Set slot hot-plug data
+HalGetSlotSurpriseRemovalData     // Get slot surprise removal data
+HalSetSlotSurpriseRemovalData     // Set slot surprise removal data
+HalGetSlotEjectData               // Get slot eject data
+HalSetSlotEjectData               // Set slot eject data
+HalGetSlotInsertData              // Get slot insert data
+HalSetSlotInsertData              // Set slot insert data
+HalGetSlotLockData                // Get slot lock data
+HalSetSlotLockData                // Set slot lock data
+HalGetSlotUnlockData              // Get slot unlock data
+HalSetSlotUnlockData              // Set slot unlock data
+HalGetSlotPowerControlData        // Get slot power control data
+HalSetSlotPowerControlData        // Set slot power control data
+HalGetSlotPowerManagementData     // Get slot power management data
+HalSetSlotPowerManagementData     // Set slot power management data
+HalGetSlotPerformanceData         // Get slot performance data
+HalSetSlotPerformanceData         // Set slot performance data
+HalGetSlotErrorData               // Get slot error data
+HalSetSlotErrorData               // Set slot error data
+HalGetSlotDebugData               // Get slot debug data
+HalSetSlotDebugData               // Set slot debug data
+HalGetSlotTestData                // Get slot test data
+HalSetSlotTestData                // Set slot test data
+HalGetSlotManufacturingData       // Get slot manufacturing data
+HalSetSlotManufacturingData       // Set slot manufacturing data
+HalGetSlotVendorData              // Get slot vendor data
+HalSetSlotVendorData              // Set slot vendor data
+HalGetSlotProductData             // Get slot product data
+HalSetSlotProductData             // Set slot product data
+HalGetSlotRevisionData            // Get slot revision data
+HalSetSlotRevisionData            // Set slot revision data
+HalGetSlotSerialNumberData        // Get slot serial number data
+HalSetSlotSerialNumberData        // Set slot serial number data
+HalGetSlotAssetTagData            // Get slot asset tag data
+HalSetSlotAssetTagData            // Set slot asset tag data
+HalGetSlotLocationData            // Get slot location data
+HalSetSlotLocationData            // Set slot location data
+HalGetSlotIdentifierData          // Get slot identifier data
+HalSetSlotIdentifierData          // Set slot identifier data
+HalGetSlotTypeData                // Get slot type data
+HalSetSlotTypeData                // Set slot type data
+HalGetSlotWidthData               // Get slot width data
+HalSetSlotWidthData               // Set slot width data
+HalGetSlotSpeedData               // Get slot speed data
+HalSetSlotSpeedData               // Set slot speed data
+HalGetSlotVoltageData             // Get slot voltage data
+HalSetSlotVoltageData             // Set slot voltage data
+HalGetSlotCurrentData             // Get slot current data
+HalSetSlotCurrentData             // Set slot current data
+HalGetSlotPowerDataEx             // Extended get slot power data
+HalSetSlotPowerDataEx             // Extended set slot power data
+HalGetSlotTemperatureData         // Get slot temperature data
+HalSetSlotTemperatureData         // Set slot temperature data
+HalGetSlotFanData                 // Get slot fan data
+HalSetSlotFanData                 // Set slot fan data
+HalGetSlotSensorData              // Get slot sensor data
+HalSetSlotSensorData              // Set slot sensor data
+HalGetSlotMonitorData             // Get slot monitor data
+HalSetSlotMonitorData             // Set slot monitor data
+HalGetSlotControlData             // Get slot control data
+HalSetSlotControlData             // Set slot control data
+HalGetSlotStatusData              // Get slot status data
+HalSetSlotStatusData              // Set slot status data
+HalGetSlotEventData               // Get slot event data
+HalSetSlotEventData               // Set slot event data
+HalGetSlotNotificationData        // Get slot notification data
+HalSetSlotNotificationData        // Set slot notification data
+HalGetSlotCallbackData            // Get slot callback data
+HalSetSlotCallbackData            // Set slot callback data
+HalGetSlotDriverCallbackData      // Get slot driver callback data
+HalSetSlotDriverCallbackData      // Set slot driver callback data
+HalGetSlotUserCallbackData        // Get slot user callback data
+HalSetSlotUserCallbackData        // Set slot user callback data
+HalGetSlotSystemCallbackData      // Get slot system callback data
+HalSetSlotSystemCallbackData      // Set slot system callback data
+HalGetSlotInterruptCallbackData   // Get slot interrupt callback data
+HalSetSlotInterruptCallbackData   // Set slot interrupt callback data
+HalGetSlotDmaCallbackData         // Get slot DMA callback data
+HalSetSlotDmaCallbackData         // Set slot DMA callback data
+HalGetSlotTimerCallbackData       // Get slot timer callback data
+HalSetSlotTimerCallbackData       // Set slot timer callback data
+HalGetSlotPowerCallbackData       // Get slot power callback data
+HalSetSlotPowerCallbackData       // Set slot power callback data
+HalGetSlotWakeCallbackData        // Get slot wake callback data
+HalSetSlotWakeCallbackData        // Set slot wake callback data
+HalGetSlotResetCallbackData       // Get slot reset callback data
+HalSetSlotResetCallbackData       // Set slot reset callback data
+HalGetSlotErrorCallbackData       // Get slot error callback data
+HalSetSlotErrorCallbackData       // Set slot error callback data
+HalGetSlotDebugCallbackData       // Get slot debug callback data
+HalSetSlotDebugCallbackData       // Set slot debug callback data
+HalGetSlotTestCallbackData        // Get slot test callback data
+HalSetSlotTestCallbackData        // Set slot test callback data
