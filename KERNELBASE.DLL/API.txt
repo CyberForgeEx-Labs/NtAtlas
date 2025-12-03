@@ -1,0 +1,119 @@
+BaseGetModuleHandleExInternal     // Internal module handle
+BaseGetProcAddressInternal        // Internal GetProcAddress
+BaseLoadLibraryExInternal         // Internal LoadLibraryEx
+BaseFreeLibraryInternal           // Internal FreeLibrary
+BaseGetModuleFileNameInternal     // Internal GetModuleFileName
+BaseGetModuleFileNameExInternal   // Extended internal GetModuleFileName
+BaseGetModuleInformationInternal  // Internal GetModuleInformation
+BaseEnumProcessModulesInternal    // Internal EnumProcessModules
+BaseEnumProcessModulesExInternal  // Extended internal EnumProcessModules
+BaseGetModuleBaseNameInternal     // Internal GetModuleBaseName
+BaseGetModuleBaseNameExInternal   // Extended internal GetModuleBaseName
+BaseGetModuleHandleInternal       // Internal GetModuleHandle
+BaseGetModuleHandleExInternal     // Extended internal GetModuleHandle
+BaseGetProcAddressForCallerInternal // Internal GetProcAddress for caller
+BaseGetProcAddressForCallerExInternal // Extended internal for caller
+BaseLoadLibraryForCallerInternal  // Internal LoadLibrary for caller
+BaseLoadLibraryForCallerExInternal // Extended internal for caller
+BaseFreeLibraryForCallerInternal  // Internal FreeLibrary for caller
+BaseGetModuleFileNameForCallerInternal // Internal GetModuleFileName for caller
+BaseGetModuleFileNameExForCallerInternal // Extended internal for caller
+BaseGetModuleInformationForCallerInternal // Internal for caller
+BaseEnumProcessModulesForCallerInternal // Internal for caller
+BaseEnumProcessModulesExForCallerInternal // Extended internal for caller
+BaseGetModuleBaseNameForCallerInternal // Internal for caller
+BaseGetModuleBaseNameExForCallerInternal // Extended internal for caller
+BaseGetModuleHandleForCallerInternal // Internal for caller
+BaseGetModuleHandleExForCallerInternal // Extended internal for caller
+BaseCreateProcessInternalW        // Internal CreateProcess
+BaseCreateProcessAsUserW          // Internal CreateProcessAsUser
+BaseCreateProcessWithTokenW       // Internal CreateProcessWithToken
+BaseCreateProcessWithLogonW       // Internal CreateProcessWithLogon
+BaseInitializeProcess             // Process initialization
+BaseInitializeThread              // Thread initialization
+BaseTerminateProcess              // Process termination
+BaseTerminateThread               // Thread termination
+BaseGetCurrentProcessId           // Get current process ID
+BaseGetCurrentThreadId            // Get current thread ID
+BaseGetProcessIdOfThread          // Get process ID from thread
+BaseGetThreadIdOfProcess          // Get thread ID from process
+BaseOpenProcess                   // Open process handle
+BaseOpenThread                    // Open thread handle
+BaseDuplicateHandle               // Duplicate handle
+BaseCloseHandle                   // Close handle
+BaseGetHandleInformation          // Get handle information
+BaseSetHandleInformation          // Set handle information
+BaseGetProcessTimes               // Get process times
+BaseGetThreadTimes                // Get thread times
+BaseGetProcessIoCounters          // Get process I/O counters
+BaseGetThreadIoCounters           // Get thread I/O counters
+BaseGetProcessAffinityMask        // Get process affinity
+BaseSetProcessAffinityMask        // Set process affinity
+BaseGetThreadAffinityMask         // Get thread affinity
+BaseSetThreadAffinityMask         // Set thread affinity
+BaseGetProcessPriorityBoost       // Get process priority boost
+BaseSetProcessPriorityBoost       // Set process priority boost
+BaseGetThreadPriorityBoost        // Get thread priority boost
+BaseSetThreadPriorityBoost        // Set thread priority boost
+BaseGetProcessWorkingSetSize      // Get process working set
+BaseSetProcessWorkingSetSize      // Set process working set
+BaseGetProcessHandleCount         // Get process handle count
+BaseGetProcessId                  // Get process ID
+BaseGetThreadId                   // Get thread ID
+BaseCreateJobObjectW              // Create job object
+BaseOpenJobObjectW                // Open job object
+BaseAssignProcessToJobObject      // Assign process to job
+BaseTerminateJobObject            // Terminate job object
+BaseQueryInformationJobObject     // Query job information
+BaseSetInformationJobObject       // Set job information
+BaseCreateJobSet                  // Create job set
+BaseAddJob                        // Add job to set
+BaseRemoveJob                     // Remove job from set
+BaseQueryJobSet                   // Query job set
+BaseSetJobSet                     // Set job set
+BaseCreateJobNotification         // Create job notification
+BaseSetJobNotification            // Set job notification
+BaseQueryJobNotification          // Query job notification
+BaseCreateJobCompletionPort       // Create job completion port
+BaseOpenJobCompletionPort         // Open job completion port
+BaseQueryJobCompletionPort        // Query job completion port
+BaseSetJobCompletionPort          // Set job completion port
+BaseCreateJobContainer            // Create job container
+BaseOpenJobContainer              // Open job container
+BaseQueryJobContainer             // Query job container
+BaseSetJobContainer               // Set job container
+BaseCreateJobSilo                 // Create job silo
+BaseOpenJobSilo                   // Open job silo
+BaseTerminateJobSilo              // Terminate job silo
+BaseQueryJobSilo                  // Query job silo
+BaseSetJobSilo                    // Set job silo
+BaseAssignProcessToJobSilo        // Assign process to job silo
+BaseIsProcessInJobSilo            // Check if process in job silo
+BaseCreateJobSiloCompletionPort   // Create job silo completion port
+BaseOpenJobSiloCompletionPort     // Open job silo completion port
+BaseQueryJobSiloCompletionPort    // Query job silo completion port
+BaseSetJobSiloCompletionPort      // Set job silo completion port
+BaseCreateProcessStateChange      // Create process state change
+BaseOpenProcessStateChange        // Open process state change
+BaseSetProcessStateChange         // Set process state change
+BaseQueryProcessStateChange       // Query process state change
+BaseCreateThreadStateChange       // Create thread state change
+BaseOpenThreadStateChange         // Open thread state change
+BaseSetThreadStateChange          // Set thread state change
+BaseQueryThreadStateChange        // Query thread state change
+BaseCreateDebugObject             // Create debug object
+BaseOpenDebugObject               // Open debug object
+BaseCloseDebugObject              // Close debug object
+BaseWaitForDebugObject            // Wait for debug object
+BaseSignalDebugObject             // Signal debug object
+BaseQueryDebugFilterState         // Query debug filter state
+BaseSetDebugFilterState           // Set debug filter state
+BaseCreateProcessDebugPort        // Create process debug port
+BaseOpenProcessDebugPort          // Open process debug port
+BaseCloseProcessDebugPort         // Close process debug port
+BaseDebugProcess                  // Debug process
+BaseDebugThread                   // Debug thread
+BaseTerminateDebuggee             // Terminate debuggee
+BaseDetachDebuggee                // Detach debuggee
+BaseQueryDebuggerInformation      // Query debugger information
+BaseSetDebuggerInformation        // Set debugger information
