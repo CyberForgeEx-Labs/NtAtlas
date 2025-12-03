@@ -1,0 +1,119 @@
+NtCreateUserProcess               // Create process with extended parameters
+NtCreateThreadEx                  // Create thread with extended flags
+NtCreateProcessEx                 // Create process with parent process
+NtGetNextProcess                  // Process enumeration
+NtGetNextThread                   // Thread enumeration
+NtQueryInformationProcessEx       // Extended process information
+NtSetInformationProcessEx
+NtQueryInformationThreadEx
+NtSetInformationThreadEx
+NtSuspendProcess                  // Suspend entire process
+NtResumeProcess                   // Resume suspended process
+NtAlertProcess                    // Alert all threads in process
+NtAlertThreadByThreadId           // Alert specific thread by ID
+NtTestAlert                       // Test if alert present
+NtImpersonateAnonymousToken       // Impersonate anonymous token
+NtImpersonateThread               // Impersonate another thread
+NtImpersonateClientOfPort         // Impersonate port client
+NtImpersonateClientOfChannel
+NtCreateTokenEx                   // Create token with extended attributes
+NtFilterToken                     // Filter token privileges
+NtCompareTokens                   // Compare two tokens
+NtAccessCheckByType               // Type-specific access check
+NtAccessCheckByTypeResultList
+NtPrivilegeCheck                  // Check specific privilege
+NtPrivilegedServiceAuditAlarm
+NtPrivilegeObjectAuditAlarm
+NtAdjustPrivilegesToken           // Adjust token privileges
+NtAdjustGroupsToken               // Adjust token groups
+NtCreateLowBoxToken               // Create low-integrity token
+NtCreateAppContainerToken         // Create AppContainer token
+NtQuerySecurityObject             // Query object security
+NtSetSecurityObject               // Set object security
+NtQueryInformationAtom            // Query atom information
+NtSetInformationAtom
+NtAddAtom                         // Add atom to table
+NtDeleteAtom
+NtFindAtom
+NtQueryDefaultLocale              // Query default locale
+NtSetDefaultLocale
+NtQueryInstallUILanguage          // Query installed UI language
+NtSetInstallUILanguage
+NtQueryDefaultUILanguage
+NtSetDefaultUILanguage
+NtQueryThreadCycleTime            // Query thread CPU cycles
+NtQueryProcessCycleTime
+NtQueryIdleProcessorCycleTime
+NtQueryTotalCycleTime
+NtQueryPerformanceFrequency       // Query performance counter frequency
+NtQueryPerformanceCounter         // Query performance counter
+NtQueryTimerResolution            // Query timer resolution
+NtSetTimerResolution
+NtDelayExecution                  // Delay execution (sleep)
+NtYieldExecution                  // Yield execution to another thread
+NtWaitForAlertByThreadId          // Wait for alert by thread ID
+NtWaitForDebugEvent               // Wait for debug event
+NtContinueDebugEvent              // Continue debug event
+NtDebugActiveProcess              // Debug active process
+NtDebugContinue                   // Continue debuggee
+NtRemoveProcessDebug              // Remove process from debugger
+NtSetInformationDebugObject       // Set debug object information
+NtQueryInformationDebugObject
+NtCreateDebugObject               // Create debug object
+NtOpenDebugObject
+NtCloseDebugObject
+NtWaitForDebugObject
+NtSignalDebugObject
+NtQueryDebugFilterState           // Query debug filter state
+NtSetDebugFilterState
+NtCreateProcessDebugPort          // Create process debug port
+NtOpenProcessDebugPort
+NtCloseProcessDebugPort
+NtDebugProcess                    // Debug a process
+NtDebugThread                     // Debug a thread
+NtTerminateDebuggee               // Terminate debuggee
+NtDetachDebuggee                  // Detach from debuggee
+NtQueryDebuggerInformation        // Query debugger information
+NtSetDebuggerInformation
+NtCreateThreadStateChange         // Create thread state change
+NtOpenThreadStateChange
+NtSetThreadStateChange
+NtQueryThreadStateChange
+NtCreateProcessStateChange
+NtOpenProcessStateChange
+NtSetProcessStateChange
+NtQueryProcessStateChange
+NtCreateJobObject                 // Create job object
+NtOpenJobObject
+NtAssignProcessToJobObject        // Assign process to job
+NtTerminateJobObject              // Terminate job object
+NtQueryInformationJobObject
+NtSetInformationJobObject
+NtIsProcessInJob                  // Check if process in job
+NtCreateJobSet                    // Create job set
+NtAddJob                          // Add job to set
+NtRemoveJob                       // Remove job from set
+NtQueryJobSet
+NtSetJobSet
+NtCreateJobNotification           // Create job notification
+NtSetJobNotification
+NtQueryJobNotification
+NtCreateJobCompletionPort         // Create job completion port
+NtOpenJobCompletionPort
+NtQueryJobCompletionPort
+NtSetJobCompletionPort
+NtCreateJobContainer              // Create job container
+NtOpenJobContainer
+NtQueryJobContainer
+NtSetJobContainer
+NtCreateJobSilo                   // Create job silo
+NtOpenJobSilo
+NtTerminateJobSilo
+NtQueryJobSilo
+NtSetJobSilo
+NtAssignProcessToJobSilo          // Assign process to job silo
+NtIsProcessInJobSilo              // Check if process in job silo
+NtCreateJobSiloCompletionPort     // Create job silo completion port
+NtOpenJobSiloCompletionPort
+NtQueryJobSiloCompletionPort
+NtSetJobSiloCompletionPort
